@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T12:52:24.810357+00:00",
+  "atualizado_em": "2026-12-04T11:32:06.415700+00:00",
   "fonte": "CVM - Dados Abertos (DFP consolidada); B3 - COTAHIST; universo de ativos Lummios (CC BY 4.0)",
   "url_fonte": "https://dados.cvm.gov.br/dataset/cia_aberta-doc-dfp",
   "url_cotacoes": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/mercado-a-vista/cotacoes-historicas/",
@@ -11,10 +11,10 @@
     2025
   ],
   "ano_referencia_fundamentos": 2025,
-  "data_ultimo_pregao_b3": "2026-12-02",
-  "quantidade_empresas": 253,
-  "quantidade_linhas_ticker": 321,
-  "quantidade_emissores_cvm_com_dados": 253,
+  "data_ultimo_pregao_b3": "2026-12-03",
+  "quantidade_empresas": 252,
+  "quantidade_linhas_ticker": 320,
+  "quantidade_emissores_cvm_com_dados": 252,
   "quantidade_ativos_acao_no_mapa": 368,
   "metodologia": {
     "p_l": "Valor de mercado estimado / lucro líquido consolidado anual; só exibido com lucro positivo.",
@@ -67,7 +67,7 @@
       "roic": 25.22,
       "divida_ebitda": 0.07,
       "cagr_lucros": 14.69,
-      "valor_mercado": 791724.54,
+      "valor_mercado": 758498.69,
       "ticker": "ALLD3"
     },
     {
@@ -80,14 +80,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2859106000.0,
       "lucro_liquido": 945293000.0,
-      "pvp": 1.02,
-      "pl": 15.02,
+      "pvp": 1.01,
+      "pl": 14.79,
       "roe": 6.74,
       "margem_liquida": 33.06,
       "roic": 10.24,
       "divida_ebitda": -0.03,
       "cagr_lucros": 36.09,
-      "valor_mercado": 14196701383.2,
+      "valor_mercado": 13982053647.8,
       "ticker": "ALOS3"
     },
     {
@@ -100,14 +100,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1872588000.0,
       "lucro_liquido": 14096000.0,
-      "pvp": 2.43,
-      "pl": 63.53,
+      "pvp": 2.39,
+      "pl": 62.6,
       "roe": 3.85,
       "margem_liquida": 0.75,
       "roic": 10.82,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 895506478.68,
+      "valor_mercado": 882433391.4,
       "ticker": "ALPK3"
     },
     {
@@ -120,14 +120,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4564874000.0,
       "lucro_liquido": 567926000.0,
-      "pvp": 2.27,
-      "pl": 13.26,
+      "pvp": 2.21,
+      "pl": 12.93,
       "roe": 15.43,
       "margem_liquida": 12.44,
       "roic": 14.64,
       "divida_ebitda": 0.79,
       "cagr_lucros": 34.95,
-      "valor_mercado": 7532948248.11,
+      "valor_mercado": 7343476690.59,
       "ticker": "ALPA3"
     },
     {
@@ -140,14 +140,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4564874000.0,
       "lucro_liquido": 567926000.0,
-      "pvp": 2.27,
-      "pl": 13.26,
+      "pvp": 2.21,
+      "pl": 12.93,
       "roe": 15.43,
       "margem_liquida": 12.44,
       "roic": 14.64,
       "divida_ebitda": 0.79,
       "cagr_lucros": 34.95,
-      "valor_mercado": 7532948248.11,
+      "valor_mercado": 7343476690.59,
       "ticker": "ALPA4"
     },
     {
@@ -167,7 +167,7 @@
       "roic": 23.2,
       "divida_ebitda": 4.27,
       "cagr_lucros": null,
-      "valor_mercado": 906330114.24,
+      "valor_mercado": 886797137.64,
       "ticker": "AVLL3"
     },
     {
@@ -180,14 +180,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4397883000.0,
       "lucro_liquido": 1733193000.0,
-      "pvp": 0.94,
-      "pl": 6.79,
+      "pvp": 0.93,
+      "pl": 6.77,
       "roe": 14.26,
       "margem_liquida": 39.41,
       "roic": 10.0,
       "divida_ebitda": 3.61,
       "cagr_lucros": -3.35,
-      "valor_mercado": 11772478998.69,
+      "valor_mercado": 11727913829.82,
       "ticker": "ALUP11"
     },
     {
@@ -200,14 +200,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4397883000.0,
       "lucro_liquido": 1733193000.0,
-      "pvp": 0.94,
-      "pl": 6.79,
+      "pvp": 0.93,
+      "pl": 6.77,
       "roe": 14.26,
       "margem_liquida": 39.41,
       "roic": 10.0,
       "divida_ebitda": 3.61,
       "cagr_lucros": -3.35,
-      "valor_mercado": 11772478998.69,
+      "valor_mercado": 11727913829.82,
       "ticker": "ALUP3"
     },
     {
@@ -220,14 +220,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4397883000.0,
       "lucro_liquido": 1733193000.0,
-      "pvp": 0.94,
-      "pl": 6.79,
+      "pvp": 0.93,
+      "pl": 6.77,
       "roe": 14.26,
       "margem_liquida": 39.41,
       "roic": 10.0,
       "divida_ebitda": 3.61,
       "cagr_lucros": -3.35,
-      "valor_mercado": 11772478998.69,
+      "valor_mercado": 11727913829.82,
       "ticker": "ALUP4"
     },
     {
@@ -247,7 +247,7 @@
       "roic": 26.06,
       "divida_ebitda": -0.5,
       "cagr_lucros": 6.39,
-      "valor_mercado": 248302763.4,
+      "valor_mercado": 249395920.22,
       "ticker": "ABEV3"
     },
     {
@@ -260,14 +260,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 12305000000.0,
       "lucro_liquido": -271000000.0,
-      "pvp": 0.18,
+      "pvp": 0.17,
       "pl": null,
       "roe": -5.57,
       "margem_liquida": -2.2,
       "roic": 3.8,
       "divida_ebitda": 0.98,
       "cagr_lucros": null,
-      "valor_mercado": 869062974.5,
+      "valor_mercado": 819001743.25,
       "ticker": "AMER3"
     },
     {
@@ -280,35 +280,15 @@
       "ano_referencia": 2025,
       "receita_liquida": 4023697000.0,
       "lucro_liquido": 256665000.0,
-      "pvp": 0.41,
-      "pl": 4.48,
+      "pvp": 0.39,
+      "pl": 4.36,
       "roe": 9.14,
       "margem_liquida": 6.38,
       "roic": 12.11,
       "divida_ebitda": 3.7,
       "cagr_lucros": null,
-      "valor_mercado": 1148694223.68,
+      "valor_mercado": 1118465428.32,
       "ticker": "ANIM3"
-    },
-    {
-      "cnpj": "14127813000151",
-      "empresa": "ARANDU INVESTIMENTOS S.A.",
-      "tickers": [
-        "ARND3"
-      ],
-      "fonte": "CVM - DFP consolidada; B3 - COTAHIST",
-      "ano_referencia": 2025,
-      "receita_liquida": 70943000.0,
-      "lucro_liquido": -459708000.0,
-      "pvp": 0.77,
-      "pl": null,
-      "roe": -208.67,
-      "margem_liquida": -648.0,
-      "roic": -199.88,
-      "divida_ebitda": null,
-      "cagr_lucros": null,
-      "valor_mercado": 102784063.51,
-      "ticker": "ARND3"
     },
     {
       "cnpj": "00242184000104",
@@ -320,14 +300,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1887757000.0,
       "lucro_liquido": 73771000.0,
-      "pvp": 1.33,
-      "pl": 23.99,
+      "pvp": 1.26,
+      "pl": 22.73,
       "roe": 5.59,
       "margem_liquida": 3.91,
       "roic": 7.29,
       "divida_ebitda": 4.13,
       "cagr_lucros": null,
-      "valor_mercado": 1770105016.89,
+      "valor_mercado": 1676576963.16,
       "ticker": "ARML3"
     },
     {
@@ -347,7 +327,7 @@
       "roic": -10.4,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 16639.64,
+      "valor_mercado": 16189.92,
       "ticker": "ATED3"
     },
     {
@@ -367,7 +347,7 @@
       "roic": 4.42,
       "divida_ebitda": 4.92,
       "cagr_lucros": null,
-      "valor_mercado": 12774577.44,
+      "valor_mercado": 12847694.4,
       "ticker": "AURE3"
     },
     {
@@ -380,14 +360,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 12815400000.0,
       "lucro_liquido": -285575000.0,
-      "pvp": 0.2,
+      "pvp": 0.19,
       "pl": null,
       "roe": -13.22,
       "margem_liquida": -2.23,
       "roic": 3.43,
       "divida_ebitda": 1.37,
       "cagr_lucros": null,
-      "valor_mercado": 394014992.8,
+      "valor_mercado": 389847526.53,
       "ticker": "AMOB3"
     },
     {
@@ -407,7 +387,7 @@
       "roic": 1.5,
       "divida_ebitda": 6.79,
       "cagr_lucros": 0.53,
-      "valor_mercado": 140453888.75,
+      "valor_mercado": 139150226.06,
       "ticker": "AXIA3"
     },
     {
@@ -427,7 +407,7 @@
       "roic": 1.5,
       "divida_ebitda": 6.79,
       "cagr_lucros": 0.53,
-      "valor_mercado": 140453888.75,
+      "valor_mercado": 139150226.06,
       "ticker": "AXIA7"
     },
     {
@@ -440,14 +420,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2873000.0,
       "lucro_liquido": -9854000.0,
-      "pvp": 0.86,
+      "pvp": 0.81,
       "pl": null,
       "roe": -4.89,
       "margem_liquida": -342.99,
       "roic": -3.42,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 213629710.77,
+      "valor_mercado": 200065919.61,
       "ticker": "AZTE3"
     },
     {
@@ -460,14 +440,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 349427000.0,
       "lucro_liquido": -618309000.0,
-      "pvp": 20.88,
+      "pvp": 20.87,
       "pl": null,
       "roe": -498.47,
       "margem_liquida": -176.95,
       "roic": -115.74,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 2332761787.34,
+      "valor_mercado": 2331137419.98,
       "ticker": "AZEV3"
     },
     {
@@ -480,14 +460,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 349427000.0,
       "lucro_liquido": -618309000.0,
-      "pvp": 20.88,
+      "pvp": 20.87,
       "pl": null,
       "roe": -498.47,
       "margem_liquida": -176.95,
       "roic": -115.74,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 2332761787.34,
+      "valor_mercado": 2331137419.98,
       "ticker": "AZEV4"
     },
     {
@@ -501,13 +481,13 @@
       "receita_liquida": 21640393000.0,
       "lucro_liquido": 124858000.0,
       "pvp": null,
-      "pl": 187.28,
+      "pl": 189.72,
       "roe": null,
       "margem_liquida": 0.58,
       "roic": 81.0,
       "divida_ebitda": 4.75,
       "cagr_lucros": null,
-      "valor_mercado": 23383584644.01,
+      "valor_mercado": 23688381020.41,
       "ticker": "AZUL3"
     },
     {
@@ -521,13 +501,13 @@
       "receita_liquida": 21640393000.0,
       "lucro_liquido": 124858000.0,
       "pvp": null,
-      "pl": 187.28,
+      "pl": 189.72,
       "roe": null,
       "margem_liquida": 0.58,
       "roic": 81.0,
       "divida_ebitda": 4.75,
       "cagr_lucros": null,
-      "valor_mercado": 23383584644.01,
+      "valor_mercado": 23688381020.41,
       "ticker": "AZUL97"
     },
     {
@@ -541,13 +521,13 @@
       "receita_liquida": 21640393000.0,
       "lucro_liquido": 124858000.0,
       "pvp": null,
-      "pl": 187.28,
+      "pl": 189.72,
       "roe": null,
       "margem_liquida": 0.58,
       "roic": 81.0,
       "divida_ebitda": 4.75,
       "cagr_lucros": null,
-      "valor_mercado": 23383584644.01,
+      "valor_mercado": 23688381020.41,
       "ticker": "AZUL98"
     },
     {
@@ -561,13 +541,13 @@
       "receita_liquida": 21640393000.0,
       "lucro_liquido": 124858000.0,
       "pvp": null,
-      "pl": 187.28,
+      "pl": 189.72,
       "roe": null,
       "margem_liquida": 0.58,
       "roic": 81.0,
       "divida_ebitda": 4.75,
       "cagr_lucros": null,
-      "valor_mercado": 23383584644.01,
+      "valor_mercado": 23688381020.41,
       "ticker": "AZUL99"
     },
     {
@@ -580,14 +560,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 11819492000.0,
       "lucro_liquido": 911249000.0,
-      "pvp": 0.38,
-      "pl": 3.32,
+      "pvp": 0.35,
+      "pl": 3.07,
       "roe": 11.61,
       "margem_liquida": 7.71,
       "roic": 7.13,
       "divida_ebitda": null,
       "cagr_lucros": 79.73,
-      "valor_mercado": 3028881330.0,
+      "valor_mercado": 2800705603.14,
       "ticker": "AZZA3"
     },
     {
@@ -620,14 +600,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 11121545000.0,
       "lucro_liquido": 4586872000.0,
-      "pvp": 4.7,
-      "pl": 17.9,
+      "pvp": 4.59,
+      "pl": 17.47,
       "roe": 25.59,
       "margem_liquida": 41.24,
       "roic": 14.42,
       "divida_ebitda": 1.2,
       "cagr_lucros": 2.02,
-      "valor_mercado": 82113694672.52,
+      "valor_mercado": 80150215768.64,
       "ticker": "B3SA3"
     },
     {
@@ -680,14 +660,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 270183106000.0,
       "lucro_liquido": 23924636000.0,
-      "pvp": 0.34,
-      "pl": 6.31,
+      "pvp": 0.33,
+      "pl": 6.17,
       "roe": 5.66,
       "margem_liquida": 8.85,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 8.33,
-      "valor_mercado": 151029664858.08,
+      "valor_mercado": 147539880070.2,
       "ticker": "BBDC3"
     },
     {
@@ -700,14 +680,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 270183106000.0,
       "lucro_liquido": 23924636000.0,
-      "pvp": 0.34,
-      "pl": 6.31,
+      "pvp": 0.33,
+      "pl": 6.17,
       "roe": 5.66,
       "margem_liquida": 8.85,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 8.33,
-      "valor_mercado": 151029664858.08,
+      "valor_mercado": 147539880070.2,
       "ticker": "BBDC4"
     },
     {
@@ -720,14 +700,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 28145817000.0,
       "lucro_liquido": 16663803000.0,
-      "pvp": 0.42,
-      "pl": 14.31,
+      "pvp": 0.41,
+      "pl": 13.87,
       "roe": 3.4,
       "margem_liquida": 59.21,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 31.23,
-      "valor_mercado": 238440740709.08,
+      "valor_mercado": 231120267027.16,
       "ticker": "BPAC11"
     },
     {
@@ -740,14 +720,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 28145817000.0,
       "lucro_liquido": 16663803000.0,
-      "pvp": 0.42,
-      "pl": 14.31,
+      "pvp": 0.41,
+      "pl": 13.87,
       "roe": 3.4,
       "margem_liquida": 59.21,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 31.23,
-      "valor_mercado": 238440740709.08,
+      "valor_mercado": 231120267027.16,
       "ticker": "BPAC3"
     },
     {
@@ -760,14 +740,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 28145817000.0,
       "lucro_liquido": 16663803000.0,
-      "pvp": 0.42,
-      "pl": 14.31,
+      "pvp": 0.41,
+      "pl": 13.87,
       "roe": 3.4,
       "margem_liquida": 59.21,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 31.23,
-      "valor_mercado": 238440740709.08,
+      "valor_mercado": 231120267027.16,
       "ticker": "BPAC5"
     },
     {
@@ -780,14 +760,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 319462104000.0,
       "lucro_liquido": 16781938000.0,
-      "pvp": 2.41,
-      "pl": 5.55,
+      "pvp": 2.31,
+      "pl": 5.32,
       "roe": 51.8,
       "margem_liquida": 5.25,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 4.77,
-      "valor_mercado": 93162126621.12,
+      "valor_mercado": 89223286708.83,
       "ticker": "BBAS3"
     },
     {
@@ -807,7 +787,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 22.57,
-      "valor_mercado": 6266216.99,
+      "valor_mercado": 6078250.79,
       "ticker": "BRSR3"
     },
     {
@@ -827,7 +807,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 22.57,
-      "valor_mercado": 6266216.99,
+      "valor_mercado": 6078250.79,
       "ticker": "BRSR5"
     },
     {
@@ -847,7 +827,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 22.57,
-      "valor_mercado": 6266216.99,
+      "valor_mercado": 6078250.79,
       "ticker": "BRSR6"
     },
     {
@@ -867,7 +847,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 28.28,
-      "valor_mercado": 5333072.98,
+      "valor_mercado": 5217126.8,
       "ticker": "BMEB3"
     },
     {
@@ -887,7 +867,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 28.28,
-      "valor_mercado": 5333072.98,
+      "valor_mercado": 5217126.8,
       "ticker": "BMEB4"
     },
     {
@@ -900,14 +880,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4773522000.0,
       "lucro_liquido": 432878000.0,
-      "pvp": 190.26,
-      "pl": 5.78,
+      "pvp": 182.94,
+      "pl": 5.56,
       "roe": 3.74,
       "margem_liquida": 9.07,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 2502906439.89,
+      "valor_mercado": 2406641174.59,
       "ticker": "PINE3"
     },
     {
@@ -920,14 +900,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4773522000.0,
       "lucro_liquido": 432878000.0,
-      "pvp": 190.26,
-      "pl": 5.78,
+      "pvp": 182.94,
+      "pl": 5.56,
       "roe": 3.74,
       "margem_liquida": 9.07,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 2502906439.89,
+      "valor_mercado": 2406641174.59,
       "ticker": "PINE4"
     },
     {
@@ -947,7 +927,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": -0.73,
-      "valor_mercado": 102807877.74,
+      "valor_mercado": 102438483.48,
       "ticker": "SANB11"
     },
     {
@@ -967,7 +947,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": -0.73,
-      "valor_mercado": 102807877.74,
+      "valor_mercado": 102438483.48,
       "ticker": "SANB3"
     },
     {
@@ -987,7 +967,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": -0.73,
-      "valor_mercado": 102807877.74,
+      "valor_mercado": 102438483.48,
       "ticker": "SANB4"
     },
     {
@@ -1007,7 +987,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 8.93,
-      "valor_mercado": 3315297.55,
+      "valor_mercado": 3302592.2,
       "ticker": "BEES3"
     },
     {
@@ -1027,7 +1007,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 8.93,
-      "valor_mercado": 3315297.55,
+      "valor_mercado": 3302592.2,
       "ticker": "BEES4"
     },
     {
@@ -1047,7 +1027,7 @@
       "roic": 15.87,
       "divida_ebitda": 0.13,
       "cagr_lucros": 6.11,
-      "valor_mercado": 190336544.0,
+      "valor_mercado": 190385508.0,
       "ticker": "BALM3"
     },
     {
@@ -1067,7 +1047,7 @@
       "roic": 15.87,
       "divida_ebitda": 0.13,
       "cagr_lucros": 6.11,
-      "valor_mercado": 190336544.0,
+      "valor_mercado": 190385508.0,
       "ticker": "BALM4"
     },
     {
@@ -1080,14 +1060,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 0.0,
       "lucro_liquido": 9017329000.0,
-      "pvp": 6.85,
-      "pl": 7.89,
+      "pvp": 6.7,
+      "pl": 7.72,
       "roe": 89.81,
       "margem_liquida": null,
       "roic": 78.79,
       "divida_ebitda": null,
       "cagr_lucros": 18.55,
-      "valor_mercado": 71145526414.85,
+      "valor_mercado": 69592554487.65,
       "ticker": "BBSE3"
     },
     {
@@ -1100,14 +1080,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1696407000.0,
       "lucro_liquido": 161262000.0,
-      "pvp": 2.33,
-      "pl": 14.04,
+      "pvp": 2.29,
+      "pl": 13.82,
       "roe": 15.05,
       "margem_liquida": 9.51,
       "roic": 15.13,
       "divida_ebitda": -1.04,
       "cagr_lucros": 35.18,
-      "valor_mercado": 2264341968.4,
+      "valor_mercado": 2228386443.76,
       "ticker": "BMOB3"
     },
     {
@@ -1140,14 +1120,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 269299000.0,
       "lucro_liquido": -6687000.0,
-      "pvp": 2.4,
+      "pvp": 2.35,
       "pl": null,
       "roe": -2.32,
       "margem_liquida": -2.48,
       "roic": -1.45,
       "divida_ebitda": 22.33,
       "cagr_lucros": null,
-      "valor_mercado": 752628426.0,
+      "valor_mercado": 737575857.48,
       "ticker": "BIOM3"
     },
     {
@@ -1160,14 +1140,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1702382000.0,
       "lucro_liquido": 296773000.0,
-      "pvp": 1.01,
-      "pl": 7.7,
+      "pvp": 1.0,
+      "pl": 7.62,
       "roe": 13.47,
       "margem_liquida": 17.43,
       "roic": 9.87,
       "divida_ebitda": null,
       "cagr_lucros": 3.13,
-      "valor_mercado": 2285290441.98,
+      "valor_mercado": 2260127083.76,
       "ticker": "BLAU3"
     },
     {
@@ -1180,14 +1160,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2622416000.0,
       "lucro_liquido": 101130000.0,
-      "pvp": 0.35,
-      "pl": 6.77,
+      "pvp": 0.34,
+      "pl": 6.65,
       "roe": 5.16,
       "margem_liquida": 3.86,
       "roic": 2.49,
       "divida_ebitda": 6.01,
       "cagr_lucros": null,
-      "valor_mercado": 684150205.3,
+      "valor_mercado": 672865253.46,
       "ticker": "SOJA3"
     },
     {
@@ -1240,14 +1220,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2420159000.0,
       "lucro_liquido": 582537000.0,
-      "pvp": 6.7,
-      "pl": 14.76,
+      "pvp": 6.74,
+      "pl": 14.84,
       "roe": 46.41,
       "margem_liquida": 24.07,
       "roic": 43.88,
       "divida_ebitda": null,
       "cagr_lucros": 10.12,
-      "valor_mercado": 8596119543.22,
+      "valor_mercado": 8645177929.96,
       "ticker": "SAUD3"
     },
     {
@@ -1261,13 +1241,13 @@
       "receita_liquida": 1172131000.0,
       "lucro_liquido": 138019000.0,
       "pvp": 0.76,
-      "pl": 11.97,
+      "pl": 11.95,
       "roe": 6.33,
       "margem_liquida": 11.78,
       "roic": 5.72,
       "divida_ebitda": 4.17,
       "cagr_lucros": 2.91,
-      "valor_mercado": 1652620431.63,
+      "valor_mercado": 1649631967.92,
       "ticker": "AGRO3"
     },
     {
@@ -1280,14 +1260,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 11622991000.0,
       "lucro_liquido": 1411225000.0,
-      "pvp": 0.52,
-      "pl": 4.3,
+      "pvp": 0.48,
+      "pl": 4.04,
       "roe": 12.66,
       "margem_liquida": 12.14,
       "roic": 8.02,
       "divida_ebitda": 2.41,
       "cagr_lucros": null,
-      "valor_mercado": 6066932912.12,
+      "valor_mercado": 5699943861.54,
       "ticker": "BRAV3"
     },
     {
@@ -1320,14 +1300,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1677263000.0,
       "lucro_liquido": 40884000.0,
-      "pvp": 0.74,
-      "pl": 27.96,
+      "pvp": 0.73,
+      "pl": 27.85,
       "roe": 2.66,
       "margem_liquida": 2.44,
       "roic": 5.98,
       "divida_ebitda": 2.99,
       "cagr_lucros": null,
-      "valor_mercado": 1143199671.57,
+      "valor_mercado": 1138819596.2,
       "ticker": "BRST3"
     },
     {
@@ -1340,14 +1320,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 7982958000.0,
       "lucro_liquido": 587087000.0,
-      "pvp": 0.67,
-      "pl": 4.26,
+      "pvp": 0.65,
+      "pl": 4.1,
       "roe": 16.74,
       "margem_liquida": 7.35,
       "roic": 23.12,
       "divida_ebitda": 0.11,
       "cagr_lucros": null,
-      "valor_mercado": 2502072398.84,
+      "valor_mercado": 2405139811.96,
       "ticker": "CEAB3"
     },
     {
@@ -1367,7 +1347,7 @@
       "roic": 31.23,
       "divida_ebitda": 0.0,
       "cagr_lucros": 19.39,
-      "valor_mercado": 58530000.0,
+      "valor_mercado": 56400000.0,
       "ticker": "CXSE3"
     },
     {
@@ -1381,13 +1361,13 @@
       "receita_liquida": 383122000.0,
       "lucro_liquido": 68390000.0,
       "pvp": 0.95,
-      "pl": 4.23,
+      "pl": 4.25,
       "roe": 23.31,
       "margem_liquida": 17.85,
       "roic": 21.43,
       "divida_ebitda": 0.01,
       "cagr_lucros": 25.43,
-      "valor_mercado": 289529845.16,
+      "valor_mercado": 290785032.35,
       "ticker": "CAMB3"
     },
     {
@@ -1400,14 +1380,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 12262939000.0,
       "lucro_liquido": 217001000.0,
-      "pvp": 0.5,
-      "pl": 7.89,
+      "pvp": 0.51,
+      "pl": 8.09,
       "roe": 6.63,
       "margem_liquida": 1.77,
       "roic": 7.92,
       "divida_ebitda": null,
       "cagr_lucros": -1.96,
-      "valor_mercado": 1712177584.64,
+      "valor_mercado": 1756516844.8,
       "ticker": "CAML3"
     },
     {
@@ -1427,7 +1407,7 @@
       "roic": 13.99,
       "divida_ebitda": 2.46,
       "cagr_lucros": 7.06,
-      "valor_mercado": 6517537.65,
+      "valor_mercado": 6512467.97,
       "ticker": "CLSC3"
     },
     {
@@ -1447,7 +1427,7 @@
       "roic": 13.99,
       "divida_ebitda": 2.46,
       "cagr_lucros": 7.06,
-      "valor_mercado": 6517537.65,
+      "valor_mercado": 6512467.97,
       "ticker": "CLSC4"
     },
     {
@@ -1507,7 +1487,7 @@
       "roic": 13.9,
       "divida_ebitda": 2.11,
       "cagr_lucros": 11.33,
-      "valor_mercado": 37998995.14,
+      "valor_mercado": 37655439.58,
       "ticker": "CMIG3"
     },
     {
@@ -1527,7 +1507,7 @@
       "roic": 13.9,
       "divida_ebitda": 2.11,
       "cagr_lucros": 11.33,
-      "valor_mercado": 37998995.14,
+      "valor_mercado": 37655439.58,
       "ticker": "CMIG4"
     },
     {
@@ -1540,14 +1520,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2334454000.0,
       "lucro_liquido": 188676000.0,
-      "pvp": 0.65,
-      "pl": 11.24,
+      "pvp": 0.64,
+      "pl": 11.1,
       "roe": 5.69,
       "margem_liquida": 8.08,
       "roic": 1.3,
       "divida_ebitda": -0.04,
       "cagr_lucros": 21.93,
-      "valor_mercado": 2121181100.0,
+      "valor_mercado": 2094628988.0,
       "ticker": "FESA3"
     },
     {
@@ -1560,14 +1540,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2334454000.0,
       "lucro_liquido": 188676000.0,
-      "pvp": 0.65,
-      "pl": 11.24,
+      "pvp": 0.64,
+      "pl": 11.1,
       "roe": 5.69,
       "margem_liquida": 8.08,
       "roic": 1.3,
       "divida_ebitda": -0.04,
       "cagr_lucros": 21.93,
-      "valor_mercado": 2121181100.0,
+      "valor_mercado": 2094628988.0,
       "ticker": "FESA4"
     },
     {
@@ -1607,7 +1587,7 @@
       "roic": 8.37,
       "divida_ebitda": 1.82,
       "cagr_lucros": null,
-      "valor_mercado": 4641328814.5,
+      "valor_mercado": 4601545996.09,
       "ticker": "CSNA3"
     },
     {
@@ -1621,13 +1601,13 @@
       "receita_liquida": 11566926000.0,
       "lucro_liquido": 18239000.0,
       "pvp": 0.09,
-      "pl": 9.35,
+      "pl": 9.87,
       "roe": 0.94,
       "margem_liquida": 0.16,
       "roic": 6.98,
       "divida_ebitda": null,
       "cagr_lucros": -31.59,
-      "valor_mercado": 170536486.32,
+      "valor_mercado": 180010735.56,
       "ticker": "VVEO3"
     },
     {
@@ -1687,7 +1667,7 @@
       "roic": 4.95,
       "divida_ebitda": 2.41,
       "cagr_lucros": null,
-      "valor_mercado": 7383167.82,
+      "valor_mercado": 7409210.74,
       "ticker": "CBAV3"
     },
     {
@@ -1707,7 +1687,7 @@
       "roic": -2.6,
       "divida_ebitda": 2.15,
       "cagr_lucros": null,
-      "valor_mercado": 1825169.64,
+      "valor_mercado": 1800637.79,
       "ticker": "PCAR3"
     },
     {
@@ -1787,7 +1767,7 @@
       "roic": 11.14,
       "divida_ebitda": 1.95,
       "cagr_lucros": 11.64,
-      "valor_mercado": 24487508.98,
+      "valor_mercado": 24324461.15,
       "ticker": "CSMG3"
     },
     {
@@ -1800,14 +1780,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 510334000.0,
       "lucro_liquido": 235310000.0,
-      "pvp": 1.53,
-      "pl": 7.57,
+      "pvp": 1.43,
+      "pl": 7.08,
       "roe": 18.97,
       "margem_liquida": 46.11,
       "roic": 26.87,
       "divida_ebitda": null,
       "cagr_lucros": -12.75,
-      "valor_mercado": 1781477907.3,
+      "valor_mercado": 1665020196.0,
       "ticker": "CEBR3"
     },
     {
@@ -1820,14 +1800,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 510334000.0,
       "lucro_liquido": 235310000.0,
-      "pvp": 1.53,
-      "pl": 7.57,
+      "pvp": 1.43,
+      "pl": 7.08,
       "roe": 18.97,
       "margem_liquida": 46.11,
       "roic": 26.87,
       "divida_ebitda": null,
       "cagr_lucros": -12.75,
-      "valor_mercado": 1781477907.3,
+      "valor_mercado": 1665020196.0,
       "ticker": "CEBR5"
     },
     {
@@ -1840,14 +1820,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 510334000.0,
       "lucro_liquido": 235310000.0,
-      "pvp": 1.53,
-      "pl": 7.57,
+      "pvp": 1.43,
+      "pl": 7.08,
       "roe": 18.97,
       "margem_liquida": 46.11,
       "roic": 26.87,
       "divida_ebitda": null,
       "cagr_lucros": -12.75,
-      "valor_mercado": 1781477907.3,
+      "valor_mercado": 1665020196.0,
       "ticker": "CEBR6"
     },
     {
@@ -1947,7 +1927,7 @@
       "roic": 21.05,
       "divida_ebitda": 2.2,
       "cagr_lucros": 19.39,
-      "valor_mercado": 1944971.1,
+      "valor_mercado": 1941335.64,
       "ticker": "TEND3"
     },
     {
@@ -1960,14 +1940,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 40418596000.0,
       "lucro_liquido": -10194401000.0,
-      "pvp": 0.47,
+      "pvp": 0.46,
       "pl": null,
       "roe": -28.96,
       "margem_liquida": -25.22,
       "roic": -0.17,
       "divida_ebitda": 2.32,
       "cagr_lucros": null,
-      "valor_mercado": 14729074380.84,
+      "valor_mercado": 14333131521.14,
       "ticker": "CSAN3"
     },
     {
@@ -1980,14 +1960,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 44367780000.0,
       "lucro_liquido": 5742553000.0,
-      "pvp": 2.15,
-      "pl": 8.82,
+      "pvp": 2.12,
+      "pl": 8.68,
       "roe": 25.35,
       "margem_liquida": 12.94,
       "roic": 15.86,
       "divida_ebitda": 1.11,
       "cagr_lucros": 9.15,
-      "valor_mercado": 50630060093.6,
+      "valor_mercado": 49823481985.6,
       "ticker": "CPFE3"
     },
     {
@@ -2000,14 +1980,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2836184000.0,
       "lucro_liquido": 296866000.0,
-      "pvp": 0.85,
-      "pl": 4.56,
+      "pvp": 0.83,
+      "pl": 4.45,
       "roe": 19.39,
       "margem_liquida": 10.47,
       "roic": 28.89,
       "divida_ebitda": 0.63,
       "cagr_lucros": null,
-      "valor_mercado": 1352452867.92,
+      "valor_mercado": 1319644038.24,
       "ticker": "CSED3"
     },
     {
@@ -2020,14 +2000,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 18025121000.0,
       "lucro_liquido": 1649159000.0,
-      "pvp": 41.26,
-      "pl": 167.16,
+      "pvp": 40.53,
+      "pl": 164.2,
       "roe": 19.46,
       "margem_liquida": 9.15,
       "roic": 55.3,
       "divida_ebitda": 0.05,
       "cagr_lucros": -16.37,
-      "valor_mercado": 275677127501.64,
+      "valor_mercado": 270793083904.17,
       "ticker": "CMIN3"
     },
     {
@@ -2047,7 +2027,7 @@
       "roic": 22.25,
       "divida_ebitda": 0.16,
       "cagr_lucros": null,
-      "valor_mercado": 587982.78,
+      "valor_mercado": 585501.84,
       "ticker": "CSUD3"
     },
     {
@@ -2060,14 +2040,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5399424000.0,
       "lucro_liquido": 1081220000.0,
-      "pvp": 5.09,
-      "pl": 7.82,
+      "pvp": 4.89,
+      "pl": 7.51,
       "roe": 72.77,
       "margem_liquida": 20.02,
       "roic": 72.44,
       "divida_ebitda": 0.09,
       "cagr_lucros": 41.59,
-      "valor_mercado": 8455906455.3,
+      "valor_mercado": 8120134577.84,
       "ticker": "CURY3"
     },
     {
@@ -2080,14 +2060,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1488493000.0,
       "lucro_liquido": -40935000.0,
-      "pvp": 0.89,
+      "pvp": 0.88,
       "pl": null,
       "roe": -8.1,
       "margem_liquida": -2.75,
       "roic": 28.81,
       "divida_ebitda": 0.22,
       "cagr_lucros": null,
-      "valor_mercado": 427054842.16,
+      "valor_mercado": 421846856.28,
       "ticker": "CVCB3"
     },
     {
@@ -2107,7 +2087,7 @@
       "roic": 12.41,
       "divida_ebitda": 3.29,
       "cagr_lucros": 5.54,
-      "valor_mercado": 7663226.12,
+      "valor_mercado": 7513038.61,
       "ticker": "CYRE3"
     },
     {
@@ -2127,7 +2107,7 @@
       "roic": 12.41,
       "divida_ebitda": 3.29,
       "cagr_lucros": 5.54,
-      "valor_mercado": 7663226.12,
+      "valor_mercado": 7513038.61,
       "ticker": "CYRE4"
     },
     {
@@ -2147,7 +2127,7 @@
       "roic": 7.91,
       "divida_ebitda": 0.1,
       "cagr_lucros": 183.6,
-      "valor_mercado": 240870.28,
+      "valor_mercado": 231255.71,
       "ticker": "DMVF3"
     },
     {
@@ -2161,13 +2141,13 @@
       "receita_liquida": 1218547000.0,
       "lucro_liquido": 80773000.0,
       "pvp": 1.62,
-      "pl": 28.88,
+      "pl": 28.93,
       "roe": 5.75,
       "margem_liquida": 6.63,
       "roic": 10.04,
       "divida_ebitda": 0.72,
       "cagr_lucros": 24.88,
-      "valor_mercado": 2332980335.64,
+      "valor_mercado": 2336458934.55,
       "ticker": "DESK3"
     },
     {
@@ -2187,7 +2167,7 @@
       "roic": 3.9,
       "divida_ebitda": 1.19,
       "cagr_lucros": -32.62,
-      "valor_mercado": 4683489.48,
+      "valor_mercado": 4592724.18,
       "ticker": "DXCO3"
     },
     {
@@ -2200,14 +2180,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2136828000.0,
       "lucro_liquido": 143653000.0,
-      "pvp": 0.88,
-      "pl": 6.12,
+      "pvp": 0.85,
+      "pl": 5.92,
       "roe": 14.71,
       "margem_liquida": 6.72,
       "roic": 16.3,
       "divida_ebitda": -0.41,
       "cagr_lucros": -0.03,
-      "valor_mercado": 879165937.77,
+      "valor_mercado": 849721586.56,
       "ticker": "DEXP3"
     },
     {
@@ -2220,14 +2200,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2136828000.0,
       "lucro_liquido": 143653000.0,
-      "pvp": 0.88,
-      "pl": 6.12,
+      "pvp": 0.85,
+      "pl": 5.92,
       "roe": 14.71,
       "margem_liquida": 6.72,
       "roic": 16.3,
       "divida_ebitda": -0.41,
       "cagr_lucros": -0.03,
-      "valor_mercado": 879165937.77,
+      "valor_mercado": 849721586.56,
       "ticker": "DEXP4"
     },
     {
@@ -2240,14 +2220,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 11170362000.0,
       "lucro_liquido": -1135024000.0,
-      "pvp": 0.7,
+      "pvp": 0.67,
       "pl": null,
       "roe": -15.31,
       "margem_liquida": -10.16,
       "roic": 4.19,
       "divida_ebitda": 2.45,
       "cagr_lucros": null,
-      "valor_mercado": 4824129732.12,
+      "valor_mercado": 4636663550.82,
       "ticker": "DASA3"
     },
     {
@@ -2260,14 +2240,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5512118000.0,
       "lucro_liquido": 124605000.0,
-      "pvp": 1.45,
-      "pl": 14.95,
+      "pvp": 1.43,
+      "pl": 14.68,
       "roe": 9.9,
       "margem_liquida": 2.26,
       "roic": 8.49,
       "divida_ebitda": 2.22,
       "cagr_lucros": 17.28,
-      "valor_mercado": 1863018225.95,
+      "valor_mercado": 1828820764.5,
       "ticker": "PNVL3"
     },
     {
@@ -2280,14 +2260,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4343008000.0,
       "lucro_liquido": 979692000.0,
-      "pvp": 2.15,
-      "pl": 5.09,
+      "pvp": 2.03,
+      "pl": 4.8,
       "roe": 43.12,
       "margem_liquida": 22.56,
       "roic": 25.91,
       "divida_ebitda": 0.97,
       "cagr_lucros": 45.52,
-      "valor_mercado": 4982032051.2,
+      "valor_mercado": 4701792748.32,
       "ticker": "DIRR3"
     },
     {
@@ -2347,7 +2327,7 @@
       "roic": null,
       "divida_ebitda": 1.42,
       "cagr_lucros": null,
-      "valor_mercado": 66617596.65,
+      "valor_mercado": 65822953.35,
       "ticker": "DOTZ3"
     },
     {
@@ -2367,7 +2347,7 @@
       "roic": -65.02,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 36066.03,
+      "valor_mercado": 37255.02,
       "ticker": "ECOM3"
     },
     {
@@ -2387,7 +2367,7 @@
       "roic": 11.1,
       "divida_ebitda": 5.87,
       "cagr_lucros": null,
-      "valor_mercado": 5210201.29,
+      "valor_mercado": 5161507.82,
       "ticker": "ECOR3"
     },
     {
@@ -2407,7 +2387,7 @@
       "roic": 10.25,
       "divida_ebitda": 0.97,
       "cagr_lucros": 29.25,
-      "valor_mercado": 237900.0,
+      "valor_mercado": 235027.5,
       "ticker": "EALT3"
     },
     {
@@ -2427,7 +2407,7 @@
       "roic": 10.25,
       "divida_ebitda": 0.97,
       "cagr_lucros": 29.25,
-      "valor_mercado": 237900.0,
+      "valor_mercado": 235027.5,
       "ticker": "EALT4"
     },
     {
@@ -2467,7 +2447,7 @@
       "roic": -6.87,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 16494.6,
+      "valor_mercado": 16197.4,
       "ticker": "EPAR3"
     },
     {
@@ -2487,7 +2467,7 @@
       "roic": 8.67,
       "divida_ebitda": 0.74,
       "cagr_lucros": null,
-      "valor_mercado": 79786138.74,
+      "valor_mercado": 80639002.62,
       "ticker": "EMBJ3"
     },
     {
@@ -2501,13 +2481,13 @@
       "receita_liquida": 14906429000.0,
       "lucro_liquido": 260930000.0,
       "pvp": 0.6,
-      "pl": 7.15,
+      "pl": 7.08,
       "roe": 8.97,
       "margem_liquida": 1.75,
       "roic": 13.17,
       "divida_ebitda": 1.12,
       "cagr_lucros": null,
-      "valor_mercado": 1866690889.04,
+      "valor_mercado": 1846902646.4,
       "ticker": "PGMN3"
     },
     {
@@ -2520,14 +2500,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 35441353000.0,
       "lucro_liquido": 3140072000.0,
-      "pvp": 1.34,
-      "pl": 9.02,
+      "pvp": 1.31,
+      "pl": 8.83,
       "roe": 14.49,
       "margem_liquida": 8.86,
       "roic": 10.53,
       "divida_ebitda": 4.87,
       "cagr_lucros": 14.33,
-      "valor_mercado": 28337671010.5,
+      "valor_mercado": 27720396002.9,
       "ticker": "ENGI11"
     },
     {
@@ -2540,14 +2520,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 35441353000.0,
       "lucro_liquido": 3140072000.0,
-      "pvp": 1.34,
-      "pl": 9.02,
+      "pvp": 1.31,
+      "pl": 8.83,
       "roe": 14.49,
       "margem_liquida": 8.86,
       "roic": 10.53,
       "divida_ebitda": 4.87,
       "cagr_lucros": 14.33,
-      "valor_mercado": 28337671010.5,
+      "valor_mercado": 27720396002.9,
       "ticker": "ENGI3"
     },
     {
@@ -2560,14 +2540,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 35441353000.0,
       "lucro_liquido": 3140072000.0,
-      "pvp": 1.34,
-      "pl": 9.02,
+      "pvp": 1.31,
+      "pl": 8.83,
       "roe": 14.49,
       "margem_liquida": 8.86,
       "roic": 10.53,
       "divida_ebitda": 4.87,
       "cagr_lucros": 14.33,
-      "valor_mercado": 28337671010.5,
+      "valor_mercado": 27720396002.9,
       "ticker": "ENGI4"
     },
     {
@@ -2587,7 +2567,7 @@
       "roic": 7.05,
       "divida_ebitda": 2.68,
       "cagr_lucros": 10.94,
-      "valor_mercado": 55711609.4,
+      "valor_mercado": 55194342.05,
       "ticker": "ENEV3"
     },
     {
@@ -2600,14 +2580,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 12860075000.0,
       "lucro_liquido": 2857919000.0,
-      "pvp": 2.12,
-      "pl": 10.31,
+      "pvp": 2.13,
+      "pl": 10.37,
       "roe": 21.82,
       "margem_liquida": 22.22,
       "roic": 13.88,
       "divida_ebitda": 3.3,
       "cagr_lucros": 0.43,
-      "valor_mercado": 29459886980.44,
+      "valor_mercado": 29642654794.2,
       "ticker": "EGIE3"
     },
     {
@@ -2627,7 +2607,7 @@
       "roic": -26.98,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 1379764.41,
+      "valor_mercado": 1250603.7,
       "ticker": "ENJU3"
     },
     {
@@ -2640,14 +2620,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 52073804000.0,
       "lucro_liquido": 2503931000.0,
-      "pvp": 1.67,
-      "pl": 18.92,
+      "pvp": 1.65,
+      "pl": 18.65,
       "roe": 8.6,
       "margem_liquida": 4.81,
       "roic": 8.29,
       "divida_ebitda": 1.91,
       "cagr_lucros": -6.2,
-      "valor_mercado": 47368371649.65,
+      "valor_mercado": 46701565886.72,
       "ticker": "EQTL3"
     },
     {
@@ -2667,7 +2647,7 @@
       "roic": 6.02,
       "divida_ebitda": 0.14,
       "cagr_lucros": -20.96,
-      "valor_mercado": 215559.85,
+      "valor_mercado": 219265.75,
       "ticker": "ETER3"
     },
     {
@@ -2687,7 +2667,7 @@
       "roic": 11.55,
       "divida_ebitda": 0.46,
       "cagr_lucros": 17.22,
-      "valor_mercado": 1830622.6,
+      "valor_mercado": 1775824.3,
       "ticker": "EUCA3"
     },
     {
@@ -2707,7 +2687,7 @@
       "roic": 11.55,
       "divida_ebitda": 0.46,
       "cagr_lucros": 17.22,
-      "valor_mercado": 1830622.6,
+      "valor_mercado": 1775824.3,
       "ticker": "EUCA4"
     },
     {
@@ -2720,14 +2700,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1920257000.0,
       "lucro_liquido": 299052000.0,
-      "pvp": 0.3,
-      "pl": 2.18,
+      "pvp": 0.28,
+      "pl": 2.08,
       "roe": 14.03,
       "margem_liquida": 15.57,
       "roic": 6.21,
       "divida_ebitda": null,
       "cagr_lucros": 41.16,
-      "valor_mercado": 652748145.12,
+      "valor_mercado": 623345075.52,
       "ticker": "EVEN3"
     },
     {
@@ -2740,14 +2720,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1498822000.0,
       "lucro_liquido": 547595000.0,
-      "pvp": 0.56,
-      "pl": 5.23,
+      "pvp": 0.55,
+      "pl": 5.18,
       "roe": 10.95,
       "margem_liquida": 36.54,
       "roic": 6.33,
       "divida_ebitda": 1.47,
       "cagr_lucros": 5.7,
-      "valor_mercado": 2862345158.64,
+      "valor_mercado": 2834609255.94,
       "ticker": "EZTC3"
     },
     {
@@ -2780,14 +2760,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 8291182000.0,
       "lucro_liquido": 596671000.0,
-      "pvp": 2.52,
-      "pl": 21.51,
+      "pvp": 2.51,
+      "pl": 21.42,
       "roe": 11.4,
       "margem_liquida": 7.2,
       "roic": 9.17,
       "divida_ebitda": null,
       "cagr_lucros": 18.35,
-      "valor_mercado": 12835114342.05,
+      "valor_mercado": 12780612794.95,
       "ticker": "FLRY3"
     },
     {
@@ -2807,7 +2787,7 @@
       "roic": 19.87,
       "divida_ebitda": 1.44,
       "cagr_lucros": 9.24,
-      "valor_mercado": 5418116.25,
+      "valor_mercado": 5379709.35,
       "ticker": "FRAS3"
     },
     {
@@ -2861,13 +2841,13 @@
       "receita_liquida": 69858532000.0,
       "lucro_liquido": 1418438000.0,
       "pvp": 0.87,
-      "pl": 32.98,
+      "pl": 33.1,
       "roe": 2.53,
       "margem_liquida": 2.03,
       "roic": 3.91,
       "divida_ebitda": 1.11,
       "cagr_lucros": -9.89,
-      "valor_mercado": 46785470672.64,
+      "valor_mercado": 46956059984.64,
       "ticker": "GGBR3"
     },
     {
@@ -2881,13 +2861,13 @@
       "receita_liquida": 69858532000.0,
       "lucro_liquido": 1418438000.0,
       "pvp": 0.87,
-      "pl": 32.98,
+      "pl": 33.1,
       "roe": 2.53,
       "margem_liquida": 2.03,
       "roic": 3.91,
       "divida_ebitda": 1.11,
       "cagr_lucros": -9.89,
-      "valor_mercado": 46785470672.64,
+      "valor_mercado": 46956059984.64,
       "ticker": "GGBR4"
     },
     {
@@ -2900,14 +2880,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 17283159000.0,
       "lucro_liquido": 694143000.0,
-      "pvp": 2.11,
-      "pl": 12.1,
+      "pvp": 2.08,
+      "pl": 11.91,
       "roe": 18.59,
       "margem_liquida": 4.02,
       "roic": 15.19,
       "divida_ebitda": 0.53,
       "cagr_lucros": 19.69,
-      "valor_mercado": 8400111764.8,
+      "valor_mercado": 8265109968.58,
       "ticker": "GGPS3"
     },
     {
@@ -2921,13 +2901,13 @@
       "receita_liquida": 744815000.0,
       "lucro_liquido": 83855000.0,
       "pvp": 0.59,
-      "pl": 6.16,
+      "pl": 6.15,
       "roe": 9.16,
       "margem_liquida": 11.26,
       "roic": 7.27,
       "divida_ebitda": -1.28,
       "cagr_lucros": 3.38,
-      "valor_mercado": 516558491.12,
+      "valor_mercado": 515476022.78,
       "ticker": "CGRA3"
     },
     {
@@ -2941,13 +2921,13 @@
       "receita_liquida": 744815000.0,
       "lucro_liquido": 83855000.0,
       "pvp": 0.59,
-      "pl": 6.16,
+      "pl": 6.15,
       "roe": 9.16,
       "margem_liquida": 11.26,
       "roic": 7.27,
       "divida_ebitda": -1.28,
       "cagr_lucros": 3.38,
-      "valor_mercado": 516558491.12,
+      "valor_mercado": 515476022.78,
       "ticker": "CGRA4"
     },
     {
@@ -2967,7 +2947,7 @@
       "roic": 8.58,
       "divida_ebitda": 0.0,
       "cagr_lucros": 9.74,
-      "valor_mercado": 3401143.2,
+      "valor_mercado": 3310927.2,
       "ticker": "GRND3"
     },
     {
@@ -2980,14 +2960,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 38424403000.0,
       "lucro_liquido": 1857293000.0,
-      "pvp": 0.88,
-      "pl": 5.41,
+      "pvp": 0.84,
+      "pl": 5.2,
       "roe": 17.33,
       "margem_liquida": 4.83,
       "roic": 12.92,
       "divida_ebitda": 0.31,
       "cagr_lucros": 20.66,
-      "valor_mercado": 10056815493.76,
+      "valor_mercado": 9652747014.1,
       "ticker": "GMAT3"
     },
     {
@@ -3000,14 +2980,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 3923762000.0,
       "lucro_liquido": 121899000.0,
-      "pvp": 0.66,
-      "pl": 15.96,
+      "pvp": 0.67,
+      "pl": 16.29,
       "roe": 4.16,
       "margem_liquida": 3.11,
       "roic": 3.25,
       "divida_ebitda": -1.03,
       "cagr_lucros": -22.79,
-      "valor_mercado": 1945871909.3,
+      "valor_mercado": 1986242695.8,
       "ticker": "MLAS3"
     },
     {
@@ -3020,14 +3000,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 7736413000.0,
       "lucro_liquido": 327970000.0,
-      "pvp": 0.31,
-      "pl": 2.92,
+      "pvp": 0.3,
+      "pl": 2.84,
       "roe": 10.8,
       "margem_liquida": 4.24,
       "roic": 9.01,
       "divida_ebitda": 2.28,
       "cagr_lucros": null,
-      "valor_mercado": 956774105.28,
+      "valor_mercado": 930856973.76,
       "ticker": "SBFG3"
     },
     {
@@ -3040,14 +3020,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 10497046000.0,
       "lucro_liquido": 1475168000.0,
-      "pvp": 0.57,
-      "pl": 2.07,
+      "pvp": 0.53,
+      "pl": 1.93,
       "roe": 27.43,
       "margem_liquida": 14.05,
       "roic": 29.57,
       "divida_ebitda": 0.22,
       "cagr_lucros": null,
-      "valor_mercado": 3060340749.36,
+      "valor_mercado": 2845316807.82,
       "ticker": "RIAA3"
     },
     {
@@ -3061,13 +3041,13 @@
       "receita_liquida": 28473425.0,
       "lucro_liquido": 2144306.0,
       "pvp": null,
-      "pl": 11.14,
+      "pl": 10.8,
       "roe": null,
       "margem_liquida": 7.53,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": -17.4,
-      "valor_mercado": 23879333.55,
+      "valor_mercado": 23165333.58,
       "ticker": "HAGA3"
     },
     {
@@ -3081,13 +3061,13 @@
       "receita_liquida": 28473425.0,
       "lucro_liquido": 2144306.0,
       "pvp": null,
-      "pl": 11.14,
+      "pl": 10.8,
       "roe": null,
       "margem_liquida": 7.53,
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": -17.4,
-      "valor_mercado": 23879333.55,
+      "valor_mercado": 23165333.58,
       "ticker": "HAGA4"
     },
     {
@@ -3107,7 +3087,7 @@
       "roic": 1.59,
       "divida_ebitda": 3.97,
       "cagr_lucros": null,
-      "valor_mercado": 3470246014.67,
+      "valor_mercado": 3394289877.55,
       "ticker": "HAPV3"
     },
     {
@@ -3121,13 +3101,13 @@
       "receita_liquida": 532608000.0,
       "lucro_liquido": 96823000.0,
       "pvp": 0.06,
-      "pl": 1.62,
+      "pl": 1.58,
       "roe": 3.42,
       "margem_liquida": 18.18,
       "roic": 5.05,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 156508940.16,
+      "valor_mercado": 153419947.92,
       "ticker": "HBRE3"
     },
     {
@@ -3147,7 +3127,7 @@
       "roic": 2.2,
       "divida_ebitda": 13.35,
       "cagr_lucros": 8.24,
-      "valor_mercado": 153925.04,
+      "valor_mercado": 145963.4,
       "ticker": "HBOR3"
     },
     {
@@ -3167,7 +3147,7 @@
       "roic": 7.62,
       "divida_ebitda": 0.83,
       "cagr_lucros": null,
-      "valor_mercado": 4951790.48,
+      "valor_mercado": 4992601.94,
       "ticker": "HBSA3"
     },
     {
@@ -3180,14 +3160,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2175285000.0,
       "lucro_liquido": 111916000.0,
-      "pvp": 1.19,
-      "pl": 15.67,
+      "pvp": 1.2,
+      "pl": 15.85,
       "roe": 7.58,
       "margem_liquida": 5.14,
       "roic": 10.4,
       "divida_ebitda": 1.73,
       "cagr_lucros": null,
-      "valor_mercado": 1753627524.0,
+      "valor_mercado": 1773555109.5,
       "ticker": "MATD3"
     },
     {
@@ -3200,14 +3180,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 7699157000.0,
       "lucro_liquido": 1190132000.0,
-      "pvp": 1.2,
-      "pl": 12.65,
+      "pvp": 1.19,
+      "pl": 12.52,
       "roe": 9.67,
       "margem_liquida": 15.46,
       "roic": 5.98,
       "divida_ebitda": 3.68,
       "cagr_lucros": -1.68,
-      "valor_mercado": 15051634515.36,
+      "valor_mercado": 14906055207.6,
       "ticker": "HYPE3"
     },
     {
@@ -3220,14 +3200,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1486833000.0,
       "lucro_liquido": 582576000.0,
-      "pvp": 1.53,
-      "pl": 12.24,
+      "pvp": 1.46,
+      "pl": 11.64,
       "roe": 13.0,
       "margem_liquida": 39.18,
       "roic": 11.88,
       "divida_ebitda": 2.63,
       "cagr_lucros": 27.04,
-      "valor_mercado": 7129914404.4,
+      "valor_mercado": 6783920733.04,
       "ticker": "IGTI11"
     },
     {
@@ -3240,14 +3220,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1486833000.0,
       "lucro_liquido": 582576000.0,
-      "pvp": 1.53,
-      "pl": 12.24,
+      "pvp": 1.46,
+      "pl": 11.64,
       "roe": 13.0,
       "margem_liquida": 39.18,
       "roic": 11.88,
       "divida_ebitda": 2.63,
       "cagr_lucros": 27.04,
-      "valor_mercado": 7129914404.4,
+      "valor_mercado": 6783920733.04,
       "ticker": "IGTI3"
     },
     {
@@ -3260,14 +3240,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1486833000.0,
       "lucro_liquido": 582576000.0,
-      "pvp": 1.53,
-      "pl": 12.24,
+      "pvp": 1.46,
+      "pl": 11.64,
       "roe": 13.0,
       "margem_liquida": 39.18,
       "roic": 11.88,
       "divida_ebitda": 2.63,
       "cagr_lucros": 27.04,
-      "valor_mercado": 7129914404.4,
+      "valor_mercado": 6783920733.04,
       "ticker": "IGTI4"
     },
     {
@@ -3287,7 +3267,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 48098.25,
+      "valor_mercado": 48587.76,
       "ticker": "INEP3"
     },
     {
@@ -3307,7 +3287,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 48098.25,
+      "valor_mercado": 48587.76,
       "ticker": "INEP4"
     },
     {
@@ -3320,14 +3300,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 709955000.0,
       "lucro_liquido": -341892000.0,
-      "pvp": 0.47,
+      "pvp": 0.45,
       "pl": null,
       "roe": -757.36,
       "margem_liquida": -48.16,
       "roic": -18.48,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 92156813.4,
+      "valor_mercado": 88519044.45,
       "ticker": "IFCM3"
     },
     {
@@ -3340,14 +3320,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 4460379000.0,
       "lucro_liquido": 483733000.0,
-      "pvp": 1.79,
-      "pl": 11.13,
+      "pvp": 1.78,
+      "pl": 11.1,
       "roe": 16.18,
       "margem_liquida": 10.85,
       "roic": 14.42,
       "divida_ebitda": -0.34,
       "cagr_lucros": 8.08,
-      "valor_mercado": 5383782484.5,
+      "valor_mercado": 5367418404.0,
       "ticker": "INTB3"
     },
     {
@@ -3387,7 +3367,7 @@
       "roic": 6.95,
       "divida_ebitda": 1.66,
       "cagr_lucros": null,
-      "valor_mercado": 1586064.3,
+      "valor_mercado": 1592055.1,
       "ticker": "MYPK3"
     },
     {
@@ -3407,7 +3387,7 @@
       "roic": 14.44,
       "divida_ebitda": 1.64,
       "cagr_lucros": 21.15,
-      "valor_mercado": 1774857.7,
+      "valor_mercado": 1779467.72,
       "ticker": "RANI3"
     },
     {
@@ -3440,14 +3420,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 9411153000.0,
       "lucro_liquido": 2511015000.0,
-      "pvp": 0.9,
-      "pl": 7.72,
+      "pvp": 0.91,
+      "pl": 7.8,
       "roe": 12.1,
       "margem_liquida": 26.68,
       "roic": 11.22,
       "divida_ebitda": 3.52,
       "cagr_lucros": -5.79,
-      "valor_mercado": 19377139503.24,
+      "valor_mercado": 19594930316.04,
       "ticker": "ISAE3"
     },
     {
@@ -3460,14 +3440,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 9411153000.0,
       "lucro_liquido": 2511015000.0,
-      "pvp": 0.9,
-      "pl": 7.72,
+      "pvp": 0.91,
+      "pl": 7.8,
       "roe": 12.1,
       "margem_liquida": 26.68,
       "roic": 11.22,
       "divida_ebitda": 3.52,
       "cagr_lucros": -5.79,
-      "valor_mercado": 19377139503.24,
+      "valor_mercado": 19594930316.04,
       "ticker": "ISAE4"
     },
     {
@@ -3487,7 +3467,7 @@
       "roic": 17.82,
       "divida_ebitda": 0.27,
       "cagr_lucros": 17.64,
-      "valor_mercado": 154275040.53,
+      "valor_mercado": 151622853.59,
       "ticker": "ITSA3"
     },
     {
@@ -3507,7 +3487,7 @@
       "roic": 17.82,
       "divida_ebitda": 0.27,
       "cagr_lucros": 17.64,
-      "valor_mercado": 154275040.53,
+      "valor_mercado": 151622853.59,
       "ticker": "ITSA4"
     },
     {
@@ -3527,7 +3507,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 24.93,
-      "valor_mercado": 479262490.47,
+      "valor_mercado": 472946269.8,
       "ticker": "ITUB3"
     },
     {
@@ -3547,7 +3527,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": 24.93,
-      "valor_mercado": 479262490.47,
+      "valor_mercado": 472946269.8,
       "ticker": "ITUB4"
     },
     {
@@ -3567,7 +3547,7 @@
       "roic": 6.02,
       "divida_ebitda": 1.79,
       "cagr_lucros": null,
-      "valor_mercado": 678482244.0,
+      "valor_mercado": 675466767.36,
       "ticker": "JALL3"
     },
     {
@@ -3580,14 +3560,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 3479142000.0,
       "lucro_liquido": 1868540000.0,
-      "pvp": 0.96,
-      "pl": 3.65,
+      "pvp": 0.95,
+      "pl": 3.63,
       "roe": 28.81,
       "margem_liquida": 53.71,
       "roic": 23.45,
       "divida_ebitda": 0.74,
       "cagr_lucros": 23.94,
-      "valor_mercado": 6829357741.0,
+      "valor_mercado": 6776055436.68,
       "ticker": "JHSF3"
     },
     {
@@ -3640,14 +3620,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 9640608000.0,
       "lucro_liquido": 81704000.0,
-      "pvp": 1.4,
-      "pl": 22.7,
+      "pvp": 1.39,
+      "pl": 22.46,
       "roe": 5.28,
       "margem_liquida": 0.85,
       "roic": 8.16,
       "divida_ebitda": 2.03,
       "cagr_lucros": -9.05,
-      "valor_mercado": 1854581047.92,
+      "valor_mercado": 1834669901.7,
       "ticker": "JSLG3"
     },
     {
@@ -3667,7 +3647,7 @@
       "roic": 17.87,
       "divida_ebitda": 3.28,
       "cagr_lucros": -2.61,
-      "valor_mercado": 186477.98,
+      "valor_mercado": 186810.68,
       "ticker": "CTKA3"
     },
     {
@@ -3687,7 +3667,7 @@
       "roic": 17.87,
       "divida_ebitda": 3.28,
       "cagr_lucros": -2.61,
-      "valor_mercado": 186477.98,
+      "valor_mercado": 186810.68,
       "ticker": "CTKA4"
     },
     {
@@ -3707,7 +3687,7 @@
       "roic": 21.84,
       "divida_ebitda": 0.05,
       "cagr_lucros": 18.23,
-      "valor_mercado": 1272256.88,
+      "valor_mercado": 1312123.24,
       "ticker": "KEPL3"
     },
     {
@@ -3720,14 +3700,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 20697507000.0,
       "lucro_liquido": 1678211000.0,
-      "pvp": 1.38,
-      "pl": 11.82,
+      "pvp": 1.36,
+      "pl": 11.69,
       "roe": 14.57,
       "margem_liquida": 8.11,
       "roic": 7.65,
       "divida_ebitda": 1.58,
       "cagr_lucros": null,
-      "valor_mercado": 19839611824.65,
+      "valor_mercado": 19625239583.95,
       "ticker": "KLBN11"
     },
     {
@@ -3740,14 +3720,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 20697507000.0,
       "lucro_liquido": 1678211000.0,
-      "pvp": 1.38,
-      "pl": 11.82,
+      "pvp": 1.36,
+      "pl": 11.69,
       "roe": 14.57,
       "margem_liquida": 8.11,
       "roic": 7.65,
       "divida_ebitda": 1.58,
       "cagr_lucros": null,
-      "valor_mercado": 19839611824.65,
+      "valor_mercado": 19625239583.95,
       "ticker": "KLBN3"
     },
     {
@@ -3760,14 +3740,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 20697507000.0,
       "lucro_liquido": 1678211000.0,
-      "pvp": 1.38,
-      "pl": 11.82,
+      "pvp": 1.36,
+      "pl": 11.69,
       "roe": 14.57,
       "margem_liquida": 8.11,
       "roic": 7.65,
       "divida_ebitda": 1.58,
       "cagr_lucros": null,
-      "valor_mercado": 19839611824.65,
+      "valor_mercado": 19625239583.95,
       "ticker": "KLBN4"
     },
     {
@@ -3780,14 +3760,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1761398000.0,
       "lucro_liquido": 464164000.0,
-      "pvp": 0.99,
-      "pl": 3.78,
+      "pvp": 0.95,
+      "pl": 3.63,
       "roe": 26.36,
       "margem_liquida": 26.35,
       "roic": 16.29,
       "divida_ebitda": 1.44,
       "cagr_lucros": 31.33,
-      "valor_mercado": 1755000480.96,
+      "valor_mercado": 1686598457.76,
       "ticker": "LAVV3"
     },
     {
@@ -3800,14 +3780,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 14996448000.0,
       "lucro_liquido": 213095000.0,
-      "pvp": 0.17,
-      "pl": 4.32,
+      "pvp": 0.16,
+      "pl": 4.07,
       "roe": 4.0,
       "margem_liquida": 1.42,
       "roic": 5.66,
       "divida_ebitda": 3.6,
       "cagr_lucros": -20.99,
-      "valor_mercado": 920211650.28,
+      "valor_mercado": 868053904.92,
       "ticker": "LIGT3"
     },
     {
@@ -3821,13 +3801,13 @@
       "receita_liquida": 41781588000.0,
       "lucro_liquido": 1870470000.0,
       "pvp": 1.26,
-      "pl": 17.21,
+      "pl": 17.19,
       "roe": 7.21,
       "margem_liquida": 4.48,
       "roic": 7.64,
       "divida_ebitda": null,
       "cagr_lucros": 12.28,
-      "valor_mercado": 32188929425.71,
+      "valor_mercado": 32146750210.1,
       "ticker": "RENT3"
     },
     {
@@ -3841,13 +3821,13 @@
       "receita_liquida": 41781588000.0,
       "lucro_liquido": 1870470000.0,
       "pvp": 1.26,
-      "pl": 17.21,
+      "pl": 17.19,
       "roe": 7.21,
       "margem_liquida": 4.48,
       "roic": 7.64,
       "divida_ebitda": null,
       "cagr_lucros": 12.28,
-      "valor_mercado": 32188929425.71,
+      "valor_mercado": 32146750210.1,
       "ticker": "RENT4"
     },
     {
@@ -3867,7 +3847,7 @@
       "roic": 8.99,
       "divida_ebitda": 2.09,
       "cagr_lucros": 20.58,
-      "valor_mercado": 1838547.75,
+      "valor_mercado": 1817565.75,
       "ticker": "LOGG3"
     },
     {
@@ -3880,14 +3860,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 3081024000.0,
       "lucro_liquido": 93675000.0,
-      "pvp": 2.53,
-      "pl": 29.45,
+      "pvp": 2.5,
+      "pl": 29.09,
       "roe": 9.1,
       "margem_liquida": 3.04,
       "roic": 14.66,
       "divida_ebitda": 0.64,
       "cagr_lucros": 48.43,
-      "valor_mercado": 2758280564.0,
+      "valor_mercado": 2725393372.66,
       "ticker": "LOGN3"
     },
     {
@@ -3907,7 +3887,7 @@
       "roic": 2.19,
       "divida_ebitda": 0.92,
       "cagr_lucros": null,
-      "valor_mercado": 273130.44,
+      "valor_mercado": 252438.74,
       "ticker": "LJQQ3"
     },
     {
@@ -3927,7 +3907,7 @@
       "roic": 15.55,
       "divida_ebitda": -0.26,
       "cagr_lucros": 5.86,
-      "valor_mercado": 9271958.56,
+      "valor_mercado": 8947832.89,
       "ticker": "LREN3"
     },
     {
@@ -3947,7 +3927,7 @@
       "roic": 21.8,
       "divida_ebitda": -0.67,
       "cagr_lucros": 31.87,
-      "valor_mercado": 141406.64,
+      "valor_mercado": 137288.0,
       "ticker": "LPSB3"
     },
     {
@@ -3960,14 +3940,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1488531000.0,
       "lucro_liquido": -225450000.0,
-      "pvp": 0.77,
+      "pvp": 0.72,
       "pl": null,
       "roe": -8.65,
       "margem_liquida": -15.15,
       "roic": -9.02,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 1904494086.82,
+      "valor_mercado": 1772390450.74,
       "ticker": "LWSA3"
     },
     {
@@ -3980,14 +3960,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 10437548000.0,
       "lucro_liquido": 659817000.0,
-      "pvp": 0.64,
-      "pl": 7.98,
+      "pvp": 0.63,
+      "pl": 7.82,
       "roe": 8.13,
       "margem_liquida": 6.32,
       "roic": 8.05,
       "divida_ebitda": -0.42,
       "cagr_lucros": -2.89,
-      "valor_mercado": 5262163239.57,
+      "valor_mercado": 5161548263.67,
       "ticker": "MDIA3"
     },
     {
@@ -4000,14 +3980,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 38703387000.0,
       "lucro_liquido": 204603000.0,
-      "pvp": 0.73,
-      "pl": 40.51,
+      "pvp": 0.68,
+      "pl": 37.56,
       "roe": 1.81,
       "margem_liquida": 0.53,
       "roic": 8.82,
       "divida_ebitda": 1.05,
       "cagr_lucros": -12.18,
-      "valor_mercado": 8288236702.7,
+      "valor_mercado": 7684047485.12,
       "ticker": "MGLU3"
     },
     {
@@ -4020,14 +4000,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5406682000.0,
       "lucro_liquido": 608756000.0,
-      "pvp": 4.98,
-      "pl": 7.06,
+      "pvp": 4.97,
+      "pl": 7.05,
       "roe": 74.49,
       "margem_liquida": 11.26,
       "roic": 41.03,
       "divida_ebitda": null,
       "cagr_lucros": 37.87,
-      "valor_mercado": 4297941690.0,
+      "valor_mercado": 4291164740.0,
       "ticker": "LEVE3"
     },
     {
@@ -4060,14 +4040,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 9057548000.0,
       "lucro_liquido": 1235508000.0,
-      "pvp": 1.08,
-      "pl": 3.39,
+      "pvp": 1.06,
+      "pl": 3.35,
       "roe": 30.97,
       "margem_liquida": 13.64,
       "roic": 20.05,
       "divida_ebitda": null,
       "cagr_lucros": 68.59,
-      "valor_mercado": 4189853020.75,
+      "valor_mercado": 4135719883.05,
       "ticker": "POMO3"
     },
     {
@@ -4080,14 +4060,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 9057548000.0,
       "lucro_liquido": 1235508000.0,
-      "pvp": 1.08,
-      "pl": 3.39,
+      "pvp": 1.06,
+      "pl": 3.35,
       "roe": 30.97,
       "margem_liquida": 13.64,
       "roic": 20.05,
       "divida_ebitda": null,
       "cagr_lucros": 68.59,
-      "valor_mercado": 4189853020.75,
+      "valor_mercado": 4135719883.05,
       "ticker": "POMO4"
     },
     {
@@ -4100,14 +4080,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 163962737000.0,
       "lucro_liquido": 762675000.0,
-      "pvp": 1.76,
-      "pl": 33.01,
+      "pvp": 1.73,
+      "pl": 32.55,
       "roe": 4.45,
       "margem_liquida": 0.47,
       "roic": 4.45,
       "divida_ebitda": 5.45,
       "cagr_lucros": -29.98,
-      "valor_mercado": 25175131231.66,
+      "valor_mercado": 24822932977.16,
       "ticker": "MBRF3"
     },
     {
@@ -4120,14 +4100,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1483225000.0,
       "lucro_liquido": -59982000.0,
-      "pvp": 1.56,
+      "pvp": 1.51,
       "pl": null,
       "roe": -23.58,
       "margem_liquida": -4.04,
       "roic": 19.5,
       "divida_ebitda": 1.21,
       "cagr_lucros": null,
-      "valor_mercado": 349172350.68,
+      "valor_mercado": 338902575.66,
       "ticker": "AMAR3"
     },
     {
@@ -4140,14 +4120,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 460204000.0,
       "lucro_liquido": -1140000.0,
-      "pvp": 0.81,
+      "pvp": 0.76,
       "pl": null,
       "roe": -0.26,
       "margem_liquida": -0.25,
       "roic": 3.4,
       "divida_ebitda": -1.96,
       "cagr_lucros": null,
-      "valor_mercado": 418923449.8,
+      "valor_mercado": 392882262.38,
       "ticker": "CASH3"
     },
     {
@@ -4160,14 +4140,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1117283000.0,
       "lucro_liquido": 150056000.0,
-      "pvp": 0.37,
-      "pl": 3.01,
+      "pvp": 0.36,
+      "pl": 2.96,
       "roe": 11.61,
       "margem_liquida": 13.43,
       "roic": 4.64,
       "divida_ebitda": 1.73,
       "cagr_lucros": 21.29,
-      "valor_mercado": 452137514.4,
+      "valor_mercado": 443916832.32,
       "ticker": "MELK3"
     },
     {
@@ -4187,7 +4167,7 @@
       "roic": 3.9,
       "divida_ebitda": 1.11,
       "cagr_lucros": -9.92,
-      "valor_mercado": 14216635671.15,
+      "valor_mercado": 14223661704.25,
       "ticker": "GOAU3"
     },
     {
@@ -4207,7 +4187,7 @@
       "roic": 3.9,
       "divida_ebitda": 1.11,
       "cagr_lucros": -9.92,
-      "valor_mercado": 14216635671.15,
+      "valor_mercado": 14223661704.25,
       "ticker": "GOAU4"
     },
     {
@@ -4280,14 +4260,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 54830072000.0,
       "lucro_liquido": 848260000.0,
-      "pvp": 1.98,
-      "pl": 4.43,
+      "pvp": 1.95,
+      "pl": 4.34,
       "roe": 85.66,
       "margem_liquida": 1.55,
       "roic": 14.36,
       "divida_ebitda": null,
       "cagr_lucros": 4.0,
-      "valor_mercado": 3754407615.63,
+      "valor_mercado": 3685428998.02,
       "ticker": "BEEF3"
     },
     {
@@ -4307,7 +4287,7 @@
       "roic": null,
       "divida_ebitda": -0.21,
       "cagr_lucros": 98.92,
-      "valor_mercado": 259153.65,
+      "valor_mercado": 276903.9,
       "ticker": "MNPR3"
     },
     {
@@ -4320,14 +4300,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1054924000.0,
       "lucro_liquido": 78116000.0,
-      "pvp": 0.33,
-      "pl": 4.47,
+      "pvp": 0.32,
+      "pl": 4.39,
       "roe": 7.45,
       "margem_liquida": 7.4,
       "roic": 4.64,
       "divida_ebitda": 0.78,
       "cagr_lucros": 9.74,
-      "valor_mercado": 349056906.0,
+      "valor_mercado": 342710416.8,
       "ticker": "MTRE3"
     },
     {
@@ -4340,14 +4320,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 18850645000.0,
       "lucro_liquido": 3503497000.0,
-      "pvp": 2.09,
-      "pl": 9.71,
+      "pvp": 2.07,
+      "pl": 9.62,
       "roe": 23.14,
       "margem_liquida": 18.59,
       "roic": 11.8,
       "divida_ebitda": 3.82,
       "cagr_lucros": 109.84,
-      "valor_mercado": 34017451291.8,
+      "valor_mercado": 33715878142.05,
       "ticker": "MOTV3"
     },
     {
@@ -4360,14 +4340,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2356938000.0,
       "lucro_liquido": 420173000.0,
-      "pvp": 1.06,
-      "pl": 3.84,
+      "pvp": 1.05,
+      "pl": 3.79,
       "roe": 27.53,
       "margem_liquida": 17.83,
       "roic": 20.49,
       "divida_ebitda": 1.23,
       "cagr_lucros": null,
-      "valor_mercado": 1612780336.37,
+      "valor_mercado": 1594194077.91,
       "ticker": "MDNE3"
     },
     {
@@ -4380,14 +4360,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 14672054000.0,
       "lucro_liquido": 318364000.0,
-      "pvp": 0.75,
-      "pl": 6.95,
+      "pvp": 0.74,
+      "pl": 6.87,
       "roe": 11.66,
       "margem_liquida": 2.17,
       "roic": 13.01,
       "divida_ebitda": 1.77,
       "cagr_lucros": 23.9,
-      "valor_mercado": 2211295594.32,
+      "valor_mercado": 2187554690.7,
       "ticker": "MOVI3"
     },
     {
@@ -4400,14 +4380,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1092985000.0,
       "lucro_liquido": 13158000.0,
-      "pvp": 2.5,
-      "pl": 162.37,
+      "pvp": 2.55,
+      "pl": 165.65,
       "roe": 1.54,
       "margem_liquida": 1.2,
       "roic": 7.65,
       "divida_ebitda": 2.16,
       "cagr_lucros": -25.88,
-      "valor_mercado": 2136522340.75,
+      "valor_mercado": 2179611866.95,
       "ticker": "ESPA3"
     },
     {
@@ -4427,7 +4407,7 @@
       "roic": 0.98,
       "divida_ebitda": 1.48,
       "cagr_lucros": null,
-      "valor_mercado": 3078658.22,
+      "valor_mercado": 3050516.92,
       "ticker": "MRVE3"
     },
     {
@@ -4440,14 +4420,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2739082000.0,
       "lucro_liquido": 1141233000.0,
-      "pvp": 2.27,
-      "pl": 12.52,
+      "pvp": 2.22,
+      "pl": 12.27,
       "roe": 19.11,
       "margem_liquida": 41.66,
       "roic": 14.2,
       "divida_ebitda": null,
       "cagr_lucros": 3.43,
-      "valor_mercado": 14283503789.73,
+      "valor_mercado": 14004586449.54,
       "ticker": "MULT3"
     },
     {
@@ -4487,7 +4467,7 @@
       "roic": 9.91,
       "divida_ebitda": 2.55,
       "cagr_lucros": null,
-      "valor_mercado": 7623839.8,
+      "valor_mercado": 7411081.48,
       "ticker": "NATU3"
     },
     {
@@ -4500,14 +4480,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 216120000.0,
       "lucro_liquido": 5386000.0,
-      "pvp": 0.7,
-      "pl": 6.56,
+      "pvp": 0.76,
+      "pl": 7.17,
       "roe": 11.26,
       "margem_liquida": 2.49,
       "roic": 8.35,
       "divida_ebitda": 2.16,
       "cagr_lucros": 9.43,
-      "valor_mercado": 35333178.0,
+      "valor_mercado": 38641528.0,
       "ticker": "NUTR3"
     },
     {
@@ -4520,14 +4500,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2133917000.0,
       "lucro_liquido": 105475000.0,
-      "pvp": 1.76,
-      "pl": 16.93,
+      "pvp": 1.68,
+      "pl": 16.14,
       "roe": 10.51,
       "margem_liquida": 4.94,
       "roic": 10.65,
       "divida_ebitda": 2.13,
       "cagr_lucros": null,
-      "valor_mercado": 1786152282.88,
+      "valor_mercado": 1702426394.62,
       "ticker": "OPCT3"
     },
     {
@@ -4567,7 +4547,7 @@
       "roic": 9.33,
       "divida_ebitda": 3.81,
       "cagr_lucros": 25.66,
-      "valor_mercado": 1890818.09,
+      "valor_mercado": 1857173.64,
       "ticker": "ORVR3"
     },
     {
@@ -4600,14 +4580,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 291854.0,
       "lucro_liquido": 6961.0,
-      "pvp": 995.03,
-      "pl": 19293.73,
+      "pvp": 971.48,
+      "pl": 18837.08,
       "roe": 5.42,
       "margem_liquida": 2.39,
       "roic": 6.46,
       "divida_ebitda": 5.03,
       "cagr_lucros": -79.04,
-      "valor_mercado": 134303667.94,
+      "valor_mercado": 131124882.9,
       "ticker": "PDTC3"
     },
     {
@@ -4667,7 +4647,7 @@
       "roic": 6.87,
       "divida_ebitda": 3.47,
       "cagr_lucros": null,
-      "valor_mercado": 203021.28,
+      "valor_mercado": 195971.93,
       "ticker": "PTBL3"
     },
     {
@@ -4687,7 +4667,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 493.05,
+      "valor_mercado": 525.92,
       "ticker": "PDGR3"
     },
     {
@@ -4700,14 +4680,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 3157609000.0,
       "lucro_liquido": 638352000.0,
-      "pvp": 0.7,
-      "pl": 4.76,
+      "pvp": 0.69,
+      "pl": 4.65,
       "roe": 14.9,
       "margem_liquida": 20.22,
       "roic": 9.17,
       "divida_ebitda": 1.6,
       "cagr_lucros": null,
-      "valor_mercado": 3038181113.36,
+      "valor_mercado": 2967866410.64,
       "ticker": "RECV3"
     },
     {
@@ -4720,14 +4700,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 497549000000.0,
       "lucro_liquido": 110605000000.0,
-      "pvp": 1.39,
-      "pl": 5.23,
+      "pvp": 1.37,
+      "pl": 5.17,
       "roe": 28.18,
       "margem_liquida": 22.23,
       "roic": 14.39,
       "divida_ebitda": 1.51,
       "cagr_lucros": 77.68,
-      "valor_mercado": 578545010003.47,
+      "valor_mercado": 572089829850.37,
       "ticker": "PETR3"
     },
     {
@@ -4740,14 +4720,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 497549000000.0,
       "lucro_liquido": 110605000000.0,
-      "pvp": 1.39,
-      "pl": 5.23,
+      "pvp": 1.37,
+      "pl": 5.17,
       "roe": 28.18,
       "margem_liquida": 22.23,
       "roic": 14.39,
       "divida_ebitda": 1.51,
       "cagr_lucros": 77.68,
-      "valor_mercado": 578545010003.47,
+      "valor_mercado": 572089829850.37,
       "ticker": "PETR4"
     },
     {
@@ -4760,14 +4740,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 3281707000.0,
       "lucro_liquido": 422700000.0,
-      "pvp": 0.8,
-      "pl": 2.15,
+      "pvp": 0.77,
+      "pl": 2.09,
       "roe": 41.07,
       "margem_liquida": 12.88,
       "roic": 44.71,
       "divida_ebitda": -0.0,
       "cagr_lucros": 26.17,
-      "valor_mercado": 909035814.4,
+      "valor_mercado": 882657543.0,
       "ticker": "PLPL3"
     },
     {
@@ -4807,7 +4787,7 @@
       "roic": 17.5,
       "divida_ebitda": null,
       "cagr_lucros": 15.19,
-      "valor_mercado": 28111804.0,
+      "valor_mercado": 27356179.2,
       "ticker": "PSSA3"
     },
     {
@@ -4827,7 +4807,7 @@
       "roic": 6.61,
       "divida_ebitda": 0.88,
       "cagr_lucros": -42.57,
-      "valor_mercado": 463572.63,
+      "valor_mercado": 459396.3,
       "ticker": "POSI3"
     },
     {
@@ -4840,14 +4820,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1563623000.0,
       "lucro_liquido": 8404000.0,
-      "pvp": 1.28,
-      "pl": 85.38,
+      "pvp": 1.26,
+      "pl": 84.23,
       "roe": 1.83,
       "margem_liquida": 0.54,
       "roic": 10.37,
       "divida_ebitda": 1.12,
       "cagr_lucros": null,
-      "valor_mercado": 717517576.05,
+      "valor_mercado": 707875047.36,
       "ticker": "PRNR3"
     },
     {
@@ -4860,14 +4840,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 15583960000.0,
       "lucro_liquido": 2251479000.0,
-      "pvp": 1.96,
-      "pl": 22.4,
+      "pvp": 1.93,
+      "pl": 22.13,
       "roe": 8.71,
       "margem_liquida": 14.45,
       "roic": 2.51,
       "divida_ebitda": 3.27,
       "cagr_lucros": 37.81,
-      "valor_mercado": 50433888459.37,
+      "valor_mercado": 49834545638.43,
       "ticker": "PRIO3"
     },
     {
@@ -4887,7 +4867,7 @@
       "roic": 14.65,
       "divida_ebitda": 0.25,
       "cagr_lucros": 15.32,
-      "valor_mercado": 980888.0,
+      "valor_mercado": 977209.67,
       "ticker": "PFRM3"
     },
     {
@@ -4900,14 +4880,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1426845000.0,
       "lucro_liquido": 17049000.0,
-      "pvp": 0.43,
-      "pl": 32.71,
+      "pvp": 0.42,
+      "pl": 31.88,
       "roe": 1.31,
       "margem_liquida": 1.19,
       "roic": 6.47,
       "divida_ebitda": null,
       "cagr_lucros": -46.67,
-      "valor_mercado": 557751242.26,
+      "valor_mercado": 543595119.36,
       "ticker": "QUAL3"
     },
     {
@@ -4920,14 +4900,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 44250449000.0,
       "lucro_liquido": 1300243000.0,
-      "pvp": 4.01,
-      "pl": 22.62,
+      "pvp": 3.96,
+      "pl": 22.36,
       "roe": 18.87,
       "margem_liquida": 2.94,
       "roic": 24.75,
       "divida_ebitda": null,
       "cagr_lucros": 21.28,
-      "valor_mercado": 29406451336.02,
+      "valor_mercado": 29074471196.16,
       "ticker": "RADL3"
     },
     {
@@ -4947,7 +4927,7 @@
       "roic": 5.79,
       "divida_ebitda": 4.27,
       "cagr_lucros": null,
-      "valor_mercado": 1983163075.24,
+      "valor_mercado": 1971416074.96,
       "ticker": "RAPT3"
     },
     {
@@ -4967,7 +4947,7 @@
       "roic": 5.79,
       "divida_ebitda": 4.27,
       "cagr_lucros": null,
-      "valor_mercado": 1983163075.24,
+      "valor_mercado": 1971416074.96,
       "ticker": "RAPT4"
     },
     {
@@ -5007,7 +4987,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 26785.08,
+      "valor_mercado": 26891.71,
       "ticker": "RCSL3"
     },
     {
@@ -5027,7 +5007,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 26785.08,
+      "valor_mercado": 26891.71,
       "ticker": "RCSL4"
     },
     {
@@ -5040,14 +5020,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 55725852000.0,
       "lucro_liquido": 4843623000.0,
-      "pvp": 3.96,
-      "pl": 17.68,
+      "pvp": 3.95,
+      "pl": 17.65,
       "roe": 20.05,
       "margem_liquida": 8.69,
       "roic": 13.1,
       "divida_ebitda": 3.63,
       "cagr_lucros": 60.17,
-      "valor_mercado": 85652837092.86,
+      "valor_mercado": 85498388391.25,
       "ticker": "RDOR3"
     },
     {
@@ -5060,14 +5040,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 19392049000.0,
       "lucro_liquido": 1677899000.0,
-      "pvp": 1.97,
-      "pl": 7.81,
+      "pvp": 2.08,
+      "pl": 8.23,
       "roe": 25.57,
       "margem_liquida": 8.65,
       "roic": 12.98,
       "divida_ebitda": 3.96,
       "cagr_lucros": 6.44,
-      "valor_mercado": 13097841618.9,
+      "valor_mercado": 13816938805.82,
       "ticker": "REDE3"
     },
     {
@@ -5087,7 +5067,7 @@
       "roic": -0.11,
       "divida_ebitda": 6.39,
       "cagr_lucros": null,
-      "valor_mercado": 297244260.26,
+      "valor_mercado": 292889404.39,
       "ticker": "RNEW3"
     },
     {
@@ -5107,7 +5087,7 @@
       "roic": -0.11,
       "divida_ebitda": 6.39,
       "cagr_lucros": null,
-      "valor_mercado": 297244260.26,
+      "valor_mercado": 292889404.39,
       "ticker": "RNEW4"
     },
     {
@@ -5147,7 +5127,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 3164774090.94,
+      "valor_mercado": 3116298339.0,
       "ticker": "GEPA3"
     },
     {
@@ -5167,7 +5147,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 3164774090.94,
+      "valor_mercado": 3116298339.0,
       "ticker": "GEPA4"
     },
     {
@@ -5180,14 +5160,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1326712000.0,
       "lucro_liquido": 86170000.0,
-      "pvp": 0.43,
-      "pl": 6.3,
+      "pvp": 0.42,
+      "pl": 6.13,
       "roe": 6.96,
       "margem_liquida": 6.5,
       "roic": 4.02,
       "divida_ebitda": 3.94,
       "cagr_lucros": -13.18,
-      "valor_mercado": 543185455.01,
+      "valor_mercado": 528278135.49,
       "ticker": "ROMI3"
     },
     {
@@ -5200,14 +5180,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 13847776000.0,
       "lucro_liquido": 865125000.0,
-      "pvp": 2.29,
-      "pl": 37.22,
+      "pvp": 2.24,
+      "pl": 36.38,
       "roe": 5.97,
       "margem_liquida": 6.25,
       "roic": 10.65,
       "divida_ebitda": 1.88,
       "cagr_lucros": 23.21,
-      "valor_mercado": 32197888973.8,
+      "valor_mercado": 31474132391.68,
       "ticker": "RAIL3"
     },
     {
@@ -5227,7 +5207,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 37921332.8,
+      "valor_mercado": 37870748.0,
       "ticker": "SNSY3"
     },
     {
@@ -5247,7 +5227,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 37921332.8,
+      "valor_mercado": 37870748.0,
       "ticker": "SNSY5"
     },
     {
@@ -5267,7 +5247,7 @@
       "roic": 2.16,
       "divida_ebitda": 7.8,
       "cagr_lucros": null,
-      "valor_mercado": 651530.78,
+      "valor_mercado": 633798.16,
       "ticker": "SCAR3"
     },
     {
@@ -5347,7 +5327,7 @@
       "roic": -26.59,
       "divida_ebitda": 2.64,
       "cagr_lucros": null,
-      "valor_mercado": 69750115.92,
+      "valor_mercado": 69031042.56,
       "ticker": "SEQL3"
     },
     {
@@ -5360,14 +5340,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2216531000.0,
       "lucro_liquido": 214436000.0,
-      "pvp": 1.19,
-      "pl": 7.43,
+      "pvp": 1.16,
+      "pl": 7.27,
       "roe": 16.81,
       "margem_liquida": 9.67,
       "roic": 22.96,
       "divida_ebitda": 0.46,
       "cagr_lucros": 5.38,
-      "valor_mercado": 1592630669.76,
+      "valor_mercado": 1559450864.14,
       "ticker": "SEER3"
     },
     {
@@ -5380,14 +5360,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 43528375000.0,
       "lucro_liquido": 215250000.0,
-      "pvp": 0.78,
-      "pl": 26.77,
+      "pvp": 0.76,
+      "pl": 26.29,
       "roe": 3.28,
       "margem_liquida": 0.49,
       "roic": 11.1,
       "divida_ebitda": 2.27,
       "cagr_lucros": -11.55,
-      "valor_mercado": 5761769733.0,
+      "valor_mercado": 5659338271.08,
       "ticker": "SIMH3"
     },
     {
@@ -5400,14 +5380,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 9759214000.0,
       "lucro_liquido": 565213000.0,
-      "pvp": 1.49,
-      "pl": 14.9,
+      "pvp": 1.56,
+      "pl": 15.61,
       "roe": 11.58,
       "margem_liquida": 5.79,
       "roic": 15.55,
       "divida_ebitda": 2.01,
       "cagr_lucros": 2.04,
-      "valor_mercado": 8421111848.1,
+      "valor_mercado": 8823536662.08,
       "ticker": "SLCE3"
     },
     {
@@ -5420,14 +5400,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 7241694000.0,
       "lucro_liquido": 640534000.0,
-      "pvp": 2.15,
-      "pl": 19.05,
+      "pvp": 2.1,
+      "pl": 18.57,
       "roe": 11.5,
       "margem_liquida": 8.85,
       "roic": 13.46,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 12201761623.95,
+      "valor_mercado": 11897165518.8,
       "ticker": "SMFT3"
     },
     {
@@ -5480,14 +5460,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 50115679000.0,
       "lucro_liquido": 13437687000.0,
-      "pvp": 1.44,
-      "pl": 4.7,
+      "pvp": 1.46,
+      "pl": 4.79,
       "roe": 35.19,
       "margem_liquida": 26.81,
       "roic": 5.66,
       "divida_ebitda": 3.61,
       "cagr_lucros": null,
-      "valor_mercado": 63216734506.2,
+      "valor_mercado": 64353770591.16,
       "ticker": "SUZB3"
     },
     {
@@ -5507,7 +5487,7 @@
       "roic": 5.43,
       "divida_ebitda": 1.49,
       "cagr_lucros": -10.17,
-      "valor_mercado": 412138.8,
+      "valor_mercado": 406033.04,
       "ticker": "SYNE3"
     },
     {
@@ -5521,13 +5501,13 @@
       "receita_liquida": 7162034000.0,
       "lucro_liquido": 556731000.0,
       "pvp": 0.8,
-      "pl": 9.63,
+      "pl": 9.57,
       "roe": 8.21,
       "margem_liquida": 7.77,
       "roic": 8.26,
       "divida_ebitda": 2.63,
       "cagr_lucros": -2.72,
-      "valor_mercado": 5362389549.12,
+      "valor_mercado": 5329531770.02,
       "ticker": "SMTO3"
     },
     {
@@ -5540,14 +5520,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1463029000.0,
       "lucro_liquido": 17673000.0,
-      "pvp": 0.57,
-      "pl": 40.15,
+      "pvp": 0.56,
+      "pl": 39.53,
       "roe": 1.39,
       "margem_liquida": 1.21,
       "roic": 1.71,
       "divida_ebitda": 7.93,
       "cagr_lucros": -41.75,
-      "valor_mercado": 709562778.32,
+      "valor_mercado": 698656309.83,
       "ticker": "TASA3"
     },
     {
@@ -5560,14 +5540,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 1463029000.0,
       "lucro_liquido": 17673000.0,
-      "pvp": 0.57,
-      "pl": 40.15,
+      "pvp": 0.56,
+      "pl": 39.53,
       "roe": 1.39,
       "margem_liquida": 1.21,
       "roic": 1.71,
       "divida_ebitda": 7.93,
       "cagr_lucros": -41.75,
-      "valor_mercado": 709562778.32,
+      "valor_mercado": 698656309.83,
       "ticker": "TASA4"
     },
     {
@@ -5581,13 +5561,13 @@
       "receita_liquida": 478423000.0,
       "lucro_liquido": 71475000.0,
       "pvp": 1.24,
-      "pl": 7.58,
+      "pl": 7.6,
       "roe": 16.85,
       "margem_liquida": 14.94,
       "roic": 15.85,
       "divida_ebitda": 0.11,
       "cagr_lucros": null,
-      "valor_mercado": 541899880.3,
+      "valor_mercado": 543117632.84,
       "ticker": "TECN3"
     },
     {
@@ -5607,7 +5587,7 @@
       "roic": -3.78,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 423309.25,
+      "valor_mercado": 419628.3,
       "ticker": "TCSA3"
     },
     {
@@ -5640,14 +5620,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 59595000000.0,
       "lucro_liquido": 6177543000.0,
-      "pvp": 1.63,
-      "pl": 18.2,
+      "pvp": 1.61,
+      "pl": 17.98,
       "roe": 8.9,
       "margem_liquida": 10.37,
       "roic": 10.08,
       "divida_ebitda": null,
       "cagr_lucros": 5.31,
-      "valor_mercado": 112453387526.88,
+      "valor_mercado": 111079276795.52,
       "ticker": "VIVT3"
     },
     {
@@ -5667,7 +5647,7 @@
       "roic": -0.09,
       "divida_ebitda": 1.11,
       "cagr_lucros": null,
-      "valor_mercado": 865863.0,
+      "valor_mercado": 872597.49,
       "ticker": "LAND3"
     },
     {
@@ -5687,7 +5667,7 @@
       "roic": null,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 52455156351.12,
+      "valor_mercado": 52502929717.56,
       "ticker": "TIMS3"
     },
     {
@@ -5700,14 +5680,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5771867000.0,
       "lucro_liquido": 920742000.0,
-      "pvp": 3.78,
-      "pl": 22.36,
+      "pvp": 3.61,
+      "pl": 21.36,
       "roe": 17.65,
       "margem_liquida": 15.95,
       "roic": 17.78,
       "divida_ebitda": 0.03,
       "cagr_lucros": 25.57,
-      "valor_mercado": 20585137127.43,
+      "valor_mercado": 19668413921.07,
       "ticker": "TOTS3"
     },
     {
@@ -5727,7 +5707,7 @@
       "roic": -23.02,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 575612.79,
+      "valor_mercado": 537007.26,
       "ticker": "TPIS3"
     },
     {
@@ -5767,7 +5747,7 @@
       "roic": 15.04,
       "divida_ebitda": 3.66,
       "cagr_lucros": -6.93,
-      "valor_mercado": 13779453.43,
+      "valor_mercado": 13741062.07,
       "ticker": "TAEE11"
     },
     {
@@ -5787,7 +5767,7 @@
       "roic": 15.04,
       "divida_ebitda": 3.66,
       "cagr_lucros": -6.93,
-      "valor_mercado": 13779453.43,
+      "valor_mercado": 13741062.07,
       "ticker": "TAEE3"
     },
     {
@@ -5807,7 +5787,7 @@
       "roic": 15.04,
       "divida_ebitda": 3.66,
       "cagr_lucros": -6.93,
-      "valor_mercado": 13779453.43,
+      "valor_mercado": 13741062.07,
       "ticker": "TAEE4"
     },
     {
@@ -5847,7 +5827,7 @@
       "roic": 9.05,
       "divida_ebitda": 2.26,
       "cagr_lucros": 3.02,
-      "valor_mercado": 1144238.2,
+      "valor_mercado": 1118551.22,
       "ticker": "TRIS3"
     },
     {
@@ -5861,13 +5841,13 @@
       "receita_liquida": 16423694000.0,
       "lucro_liquido": 808699000.0,
       "pvp": 1.22,
-      "pl": 7.1,
+      "pl": 7.07,
       "roe": 18.49,
       "margem_liquida": 4.92,
       "roic": 7.5,
       "divida_ebitda": 3.19,
       "cagr_lucros": null,
-      "valor_mercado": 5739030336.03,
+      "valor_mercado": 5719051118.15,
       "ticker": "TTEN3"
     },
     {
@@ -5887,7 +5867,7 @@
       "roic": -1.94,
       "divida_ebitda": 9.96,
       "cagr_lucros": null,
-      "valor_mercado": 2861410.91,
+      "valor_mercado": 2791940.1,
       "ticker": "TUPY3"
     },
     {
@@ -5900,14 +5880,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 142369540000.0,
       "lucro_liquido": 2541908000.0,
-      "pvp": 1.9,
-      "pl": 13.28,
+      "pvp": 1.85,
+      "pl": 12.93,
       "roe": 15.15,
       "margem_liquida": 1.79,
       "roic": 10.89,
       "divida_ebitda": 1.78,
       "cagr_lucros": 22.34,
-      "valor_mercado": 33750036222.72,
+      "valor_mercado": 32869316849.64,
       "ticker": "UGPA3"
     },
     {
@@ -5960,14 +5940,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5142676000.0,
       "lucro_liquido": 481744000.0,
-      "pvp": 3.06,
-      "pl": 11.53,
+      "pvp": 3.01,
+      "pl": 11.37,
       "roe": 20.81,
       "margem_liquida": 9.37,
       "roic": 12.94,
       "divida_ebitda": 1.64,
       "cagr_lucros": 5.41,
-      "valor_mercado": 5554413260.31,
+      "valor_mercado": 5475312912.71,
       "ticker": "UNIP3"
     },
     {
@@ -5980,14 +5960,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5142676000.0,
       "lucro_liquido": 481744000.0,
-      "pvp": 3.06,
-      "pl": 11.53,
+      "pvp": 3.01,
+      "pl": 11.37,
       "roe": 20.81,
       "margem_liquida": 9.37,
       "roic": 12.94,
       "divida_ebitda": 1.64,
       "cagr_lucros": 5.41,
-      "valor_mercado": 5554413260.31,
+      "valor_mercado": 5475312912.71,
       "ticker": "UNIP5"
     },
     {
@@ -6000,14 +5980,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5142676000.0,
       "lucro_liquido": 481744000.0,
-      "pvp": 3.06,
-      "pl": 11.53,
+      "pvp": 3.01,
+      "pl": 11.37,
       "roe": 20.81,
       "margem_liquida": 9.37,
       "roic": 12.94,
       "divida_ebitda": 1.64,
       "cagr_lucros": 5.41,
-      "valor_mercado": 5554413260.31,
+      "valor_mercado": 5475312912.71,
       "ticker": "UNIP6"
     },
     {
@@ -6021,13 +6001,13 @@
       "receita_liquida": 3013799000.0,
       "lucro_liquido": 109339000.0,
       "pvp": 1.73,
-      "pl": 17.01,
+      "pl": 16.93,
       "roe": 10.61,
       "margem_liquida": 3.63,
       "roic": 21.24,
       "divida_ebitda": -0.95,
       "cagr_lucros": null,
-      "valor_mercado": 1859329217.24,
+      "valor_mercado": 1851209875.68,
       "ticker": "AUAU3"
     },
     {
@@ -6047,7 +6027,7 @@
       "roic": -3.38,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 5915598432.72,
+      "valor_mercado": 5889234325.56,
       "ticker": "USIM3"
     },
     {
@@ -6067,7 +6047,7 @@
       "roic": -3.38,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 5915598432.72,
+      "valor_mercado": 5889234325.56,
       "ticker": "USIM5"
     },
     {
@@ -6087,7 +6067,7 @@
       "roic": -3.38,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 5915598432.72,
+      "valor_mercado": 5889234325.56,
       "ticker": "USIM6"
     },
     {
@@ -6107,7 +6087,7 @@
       "roic": 7.95,
       "divida_ebitda": 1.28,
       "cagr_lucros": -13.86,
-      "valor_mercado": 244387597.75,
+      "valor_mercado": 246521987.25,
       "ticker": "VALE3"
     },
     {
@@ -6120,14 +6100,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2062563000.0,
       "lucro_liquido": 268707000.0,
-      "pvp": 0.73,
-      "pl": 4.66,
+      "pvp": 0.72,
+      "pl": 4.63,
       "roe": 15.17,
       "margem_liquida": 13.03,
       "roic": 13.89,
       "divida_ebitda": 0.21,
       "cagr_lucros": null,
-      "valor_mercado": 1253005321.65,
+      "valor_mercado": 1243590128.25,
       "ticker": "VLID3"
     },
     {
@@ -6140,14 +6120,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 5755712000.0,
       "lucro_liquido": 328702000.0,
-      "pvp": 1.26,
-      "pl": 9.83,
+      "pvp": 1.28,
+      "pl": 9.96,
       "roe": 13.14,
       "margem_liquida": 5.71,
       "roic": 11.09,
       "divida_ebitda": 4.48,
       "cagr_lucros": 12.9,
-      "valor_mercado": 3230241176.91,
+      "valor_mercado": 3272884624.79,
       "ticker": "VAMO3"
     },
     {
@@ -6167,7 +6147,7 @@
       "roic": 6.34,
       "divida_ebitda": 3.18,
       "cagr_lucros": null,
-      "valor_mercado": 302985.1,
+      "valor_mercado": 284691.66,
       "ticker": "VSTE3"
     },
     {
@@ -6187,7 +6167,7 @@
       "roic": 10.97,
       "divida_ebitda": 3.32,
       "cagr_lucros": -12.71,
-      "valor_mercado": 38381562.8,
+      "valor_mercado": 37201508.54,
       "ticker": "VBBR3"
     },
     {
@@ -6200,14 +6180,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 2259078000.0,
       "lucro_liquido": 369891000.0,
-      "pvp": 0.67,
-      "pl": 5.34,
+      "pvp": 0.66,
+      "pl": 5.24,
       "roe": 13.49,
       "margem_liquida": 16.37,
       "roic": 7.69,
       "divida_ebitda": 2.81,
       "cagr_lucros": null,
-      "valor_mercado": 1974047838.56,
+      "valor_mercado": 1937961656.0,
       "ticker": "VTRU3"
     },
     {
@@ -6220,14 +6200,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 819983000.0,
       "lucro_liquido": 66151000.0,
-      "pvp": 0.61,
-      "pl": 5.95,
+      "pvp": 0.59,
+      "pl": 5.77,
       "roe": 10.34,
       "margem_liquida": 8.07,
       "roic": 8.28,
       "divida_ebitda": 1.36,
       "cagr_lucros": -5.1,
-      "valor_mercado": 393312999.76,
+      "valor_mercado": 381572313.2,
       "ticker": "VITT3"
     },
     {
@@ -6240,14 +6220,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 3026581564.0,
       "lucro_liquido": 619502301.0,
-      "pvp": 1.29,
-      "pl": 6.14,
+      "pvp": 1.23,
+      "pl": 5.86,
       "roe": 22.75,
       "margem_liquida": 20.47,
       "roic": 23.97,
       "divida_ebitda": 0.15,
       "cagr_lucros": 33.39,
-      "valor_mercado": 3803461950.52,
+      "valor_mercado": 3629508808.16,
       "ticker": "VIVA3"
     },
     {
@@ -6267,7 +6247,7 @@
       "roic": -14.21,
       "divida_ebitda": null,
       "cagr_lucros": null,
-      "valor_mercado": 135564103.48,
+      "valor_mercado": 129224774.9,
       "ticker": "VIVR3"
     },
     {
@@ -6287,7 +6267,7 @@
       "roic": 18.62,
       "divida_ebitda": 0.87,
       "cagr_lucros": 105.82,
-      "valor_mercado": 3298278.15,
+      "valor_mercado": 3182603.94,
       "ticker": "VULC3"
     },
     {
@@ -6300,14 +6280,14 @@
       "ano_referencia": 2025,
       "receita_liquida": 40804110000.0,
       "lucro_liquido": 6775958000.0,
-      "pvp": 11.0,
-      "pl": 30.11,
+      "pvp": 11.07,
+      "pl": 30.31,
       "roe": 32.52,
       "margem_liquida": 16.61,
       "roic": 36.73,
       "divida_ebitda": -0.19,
       "cagr_lucros": 23.11,
-      "valor_mercado": 204036695166.99,
+      "valor_mercado": 205379317878.35,
       "ticker": "WEGE3"
     },
     {
@@ -6347,7 +6327,7 @@
       "roic": 87.64,
       "divida_ebitda": -0.16,
       "cagr_lucros": -8.78,
-      "valor_mercado": 4370691.33,
+      "valor_mercado": 4298682.26,
       "ticker": "WHRL3"
     },
     {
@@ -6367,7 +6347,7 @@
       "roic": 87.64,
       "divida_ebitda": -0.16,
       "cagr_lucros": -8.78,
-      "valor_mercado": 4370691.33,
+      "valor_mercado": 4298682.26,
       "ticker": "WHRL4"
     },
     {
@@ -6381,13 +6361,13 @@
       "receita_liquida": 1382973000.0,
       "lucro_liquido": 367710000.0,
       "pvp": 0.84,
-      "pl": 2.96,
+      "pl": 2.95,
       "roe": 29.97,
       "margem_liquida": 26.59,
       "roic": 25.99,
       "divida_ebitda": 0.51,
       "cagr_lucros": 13.0,
-      "valor_mercado": 1087369517.6,
+      "valor_mercado": 1085770444.78,
       "ticker": "WIZC3"
     },
     {
@@ -6407,7 +6387,7 @@
       "roic": 10.89,
       "divida_ebitda": 1.69,
       "cagr_lucros": 9.81,
-      "valor_mercado": 586943237.2,
+      "valor_mercado": 586347933.7,
       "ticker": "WLMM3"
     },
     {
@@ -6427,7 +6407,7 @@
       "roic": 10.89,
       "divida_ebitda": 1.69,
       "cagr_lucros": 9.81,
-      "valor_mercado": 586943237.2,
+      "valor_mercado": 586347933.7,
       "ticker": "WLMM4"
     },
     {
@@ -6447,7 +6427,7 @@
       "roic": 7.98,
       "divida_ebitda": 2.04,
       "cagr_lucros": 12.91,
-      "valor_mercado": 2878009.68,
+      "valor_mercado": 2791036.86,
       "ticker": "YDUQ3"
     }
   ]
